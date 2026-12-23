@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#f4efe6" />
-  <meta name="description" content="Cyfrowe Archiwum Muzealne 3D — przeglądarka modeli fotogrametrycznych GLB, chmur punktów RGB oraz dokumentacji kontroli jakości (QA)." />
+  <meta name="description" content="Galeria 3D zbiorów Muzeum - Zespołu Synagogalnego we Włodawie." />
   <title>Cyfrowe Archiwum Muzealne 3D — Modele, Chmury Punktów i Raport QA</title>
   <script>
     (function () {
@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="style.css?v=6" />
+  <link rel="stylesheet" href="style.css?v=7" />
   <script type="importmap">
     {
       "imports": {
@@ -37,6 +37,7 @@
     <!-- Institutional Top Header -->
     <header class="topbar">
       <div class="brand">
+        <a class="museum-link" href="https://muzeumwlodawa.eu/">Muzeum - Zespół Synagogalny we Włodawie</a>
         <h1 id="collectionTitle">Cyfrowe Archiwum Muzealne 3D</h1>
       </div>
 
@@ -122,7 +123,7 @@
     </header>
 
     <!-- Main Workspace -->
-    <main id="mainWorkspace" class="workspace">
+    <main id="mainWorkspace" tabindex="-1" class="workspace">
       <!-- Left / Primary Exhibition Stage Column -->
       <div class="stage-column">
         <div id="offlineBanner" class="offline-banner hidden" role="status" aria-live="polite">
@@ -229,139 +230,23 @@
         </div>
       </div>
 
-      <!-- Curatorial & Technical Dossier Sidebar -->
-      <aside id="sidebar" class="sidebar" aria-label="Karta katalogowa i raport kontroli jakości obiektu">
+      <aside id="sidebar" class="sidebar" aria-labelledby="objTitle">
         <header class="object-header">
-          <div class="object-id-row">
-            <span id="objIdBadge" class="badge mono">—</span>
-            <span id="objCategory" class="category-tag">—</span>
-            <span id="objQaBadge" class="qa-mini-badge hidden">
-              <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3.5 8.5L6.5 11.5L12.5 4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="square" />
-              </svg>
-              <span id="objQaBadgeText">QA PASS</span>
-            </span>
-          </div>
           <h2 id="objTitle">Wczytywanie…</h2>
-          <p id="objAuthor" class="obj-author">—</p>
         </header>
-
-        <!-- Hairline-Ruled Key Metrics Ledger -->
-        <div class="kpi-grid" aria-label="Podstawowe parametry obiektu">
-          <div class="kpi-card">
-            <span class="kpi-label">Wymiary rzeczywiste</span>
-            <strong id="kpiDims" class="kpi-val mono">—</strong>
+        <section class="inventory-card" aria-labelledby="inventoryTitle">
+          <h3 id="inventoryTitle">Karta ewidencyjna zabytku</h3>
+          <dl class="inventory-fields">
+            <div><dt>Numer inwentarzowy</dt><dd id="objIdBadge"></dd></div>
+            <div><dt>Rodzaj obiektu</dt><dd id="objCategory"></dd></div>
+            <div><dt>Autor</dt><dd id="objAuthor"></dd></div>
+            <div><dt>Materiał</dt><dd id="objMaterial"></dd></div>
+            <div><dt>Wymiary rzeczywiste</dt><dd id="kpiDims"></dd></div>
+          </dl>
+          <div class="inventory-document" id="inventoryDocument" hidden>
+            <a id="inventoryLink">Otwórz skan karty ewidencyjnej (PDF)</a>
           </div>
-          <div class="kpi-card">
-            <span class="kpi-label">Model użytkowy (GLB)</span>
-            <strong id="kpiGlb" class="kpi-val mono">—</strong>
-          </div>
-          <div class="kpi-card">
-            <span class="kpi-label">Chmura archiwalna (XYZ)</span>
-            <strong id="kpiCloudFull" class="kpi-val mono">—</strong>
-          </div>
-          <div class="kpi-card">
-            <span class="kpi-label">Odchyłka Low/High</span>
-            <strong id="kpiDeviation" class="kpi-val mono">—</strong>
-          </div>
-        </div>
-
-        <!-- Architectural Underline Tabs -->
-        <div class="tabs" role="tablist" aria-label="Sekcje karty katalogowej">
-          <button
-            id="tabBtnSpecs"
-            class="tab-btn active"
-            data-tab="specs"
-            role="tab"
-            aria-selected="true"
-            aria-controls="tabSpecs"
-            tabindex="0"
-            type="button"
-          >
-            Specyfikacja i pliki
-          </button>
-          <button
-            id="tabBtnQa"
-            class="tab-btn"
-            data-tab="qa"
-            role="tab"
-            aria-selected="false"
-            aria-controls="tabQa"
-            tabindex="-1"
-            type="button"
-          >
-            Kontrola jakości (QA)
-          </button>
-        </div>
-
-        <!-- Tab 1: Downloads & Specifications -->
-        <div id="tabSpecs" class="tab-panel active" role="tabpanel" aria-labelledby="tabBtnSpecs">
-          <section class="downloads-box" aria-label="Dokumentacja do pobrania">
-            <h3 class="section-heading">Pliki i dokumentacja do pobrania</h3>
-            <div class="download-actions">
-              <a id="dlGlb" class="btn btn-dl-featured btn-dl" href="#" download>
-                <span class="btn-dl-title">Model 3D (GLB)</span>
-                <span id="dlGlbMeta" class="btn-dl-meta mono">LowPoly</span>
-              </a>
-              <a id="dlPly" class="btn btn-secondary btn-dl" href="#" download>
-                <span class="btn-dl-title">Chmura punktów (PLY)</span>
-                <span id="dlPlyMeta" class="btn-dl-meta mono">Web</span>
-              </a>
-              <a id="dlHighPoly" class="btn btn-archive btn-dl" href="#" download>
-                <span class="btn-dl-title">Model 3D HighPoly</span>
-                <span id="dlHighPolyMeta" class="btn-dl-meta mono">OBJ + 8K</span>
-              </a>
-              <a id="dlPointCloudHighPoly" class="btn btn-archive btn-dl" href="#" download>
-                <span class="btn-dl-title">Chmura HighPoly (XYZ)</span>
-                <span id="dlPointCloudHighPolyMeta" class="btn-dl-meta mono">Pełna gęstość</span>
-              </a>
-              <a id="dlQaHtml" class="btn btn-secondary" href="#" target="_blank" rel="noopener">Pełny raport QA (HTML)</a>
-              <a id="dlJson" class="btn btn-secondary" href="#" target="_blank" rel="noopener">Metadane (JSON)</a>
-              <a id="dlManifest" class="btn btn-secondary btn-full" href="#" target="_blank" rel="noopener">Wykaz plików i sum SHA-256 (TXT)</a>
-            </div>
-            <div id="highPolyNotice" class="archive-notice hidden" role="status" aria-live="polite"></div>
-            <p id="archiveNote" class="archive-note">
-              Pełne pakiety źródłowe HighPoly (OBJ, STL, XYZ) przechowywane są w lokalnym archiwum produkcyjnym.
-            </p>
-          </section>
-
-          <section class="specs-section" aria-label="Specyfikacja digitalizacji">
-            <h3 class="section-heading">Specyfikacja digitalizacji</h3>
-            <dl id="specsList" class="specs-list"></dl>
-          </section>
-        </div>
-
-        <!-- Tab 2: Quality Assurance (QA) Report & Visual Verification -->
-        <div id="tabQa" class="tab-panel" role="tabpanel" aria-labelledby="tabBtnQa">
-          <div class="qa-status-banner">
-            <span class="qa-status-label">Status odbiorczy QA</span>
-            <strong class="qa-status-value">
-              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                <path d="M3 8.5L6.5 12L13 4.5" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" />
-              </svg>
-              <span id="qaStatusText">—</span>
-            </strong>
-          </div>
-
-          <section class="qa-checks-section" aria-label="5 sekcji kontroli jakości">
-            <h3 class="section-heading">Weryfikacja wg specyfikacji odbiorczej</h3>
-            <div id="qaSectionsList" class="qa-sections-list"></div>
-          </section>
-
-          <section class="qa-gallery-section" aria-label="Wizualizacje kontrolne QA">
-            <div class="qa-gallery-head">
-              <h3 class="section-heading">Dokumentacja wizualna QA</h3>
-              <p class="qa-intro">Wybierz ilustrację, aby otworzyć powiększenie z pełnym opisem pomiarowym.</p>
-            </div>
-            <div id="qaGallery" class="qa-gallery"></div>
-          </section>
-
-          <div class="qa-footer-actions">
-            <a id="dlQaHtmlTab" class="btn btn-primary btn-full" href="#" target="_blank" rel="noopener">
-              Otwórz pełny raport QA do druku (HTML)
-            </a>
-          </div>
-        </div>
+        </section>
       </aside>
     </main>
   </div>
@@ -402,20 +287,6 @@
     </div>
   </dialog>
 
-  <!-- Native Dialog: Lightbox for QA Visuals -->
-  <dialog id="lightbox" class="lightbox-dialog" aria-labelledby="lightboxTitle">
-    <div class="lightbox-inner">
-      <div class="lightbox-head">
-        <h3 id="lightboxTitle">Podgląd dokumentacji QA</h3>
-        <button id="lightboxCloseBtn" class="btn btn-secondary" type="button" aria-label="Zamknij podgląd">Zamknij</button>
-      </div>
-      <div class="lightbox-body">
-        <img id="lightboxImg" src="" alt="" />
-      </div>
-      <p id="lightboxCaption" class="lightbox-caption"></p>
-    </div>
-  </dialog>
-
-  <script type="module" src="app.js?v=6"></script>
+  <script type="module" src="app.js?v=7"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 {
   "collectionTitle": "Cyfrowe Archiwum Muzealne 3D",
-  "institution": "Digitalizacja 3D obiektów zabytkowych",
+  "institution": "Muzeum - Zespół Synagogalny we Włodawie",
   "archiveBaseUrl": "",
   "cacheVersion": "20261203-1821",
   "objects": [
@@ -123,7 +123,8 @@
           "url": "objects/MPLW_E_1212/qa/assets/glb_overview_back.png",
           "caption": "Kontrola kompletności geometrii, domknięcia podstawy (Z = 0) i ciągłości tekstury od strony tylnej."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-MPLW_E_1212.pdf"
     },
     {
       "id": "MPŁ_W_E_862",
@@ -214,7 +215,7 @@
         ],
         "medianDeviationMm": 0.0466,
         "p95DeviationMm": 0.0948,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -256,7 +257,8 @@
       "glbSizeMb": 20.97,
       "plySizeMb": 6.64,
       "lowPolyTriangles": 210000,
-      "lowPolyVertices": 105000
+      "lowPolyVertices": 105000,
+      "inventoryCardUrl": "karta-MPL_W_E_862.pdf"
     },
     {
       "id": "MPŁ_W_E_864",
@@ -347,7 +349,7 @@
         ],
         "medianDeviationMm": 0.0459,
         "p95DeviationMm": 0.0764,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -389,7 +391,8 @@
       "glbSizeMb": 12.53,
       "plySizeMb": 7.26,
       "lowPolyTriangles": 229999,
-      "lowPolyVertices": 115003
+      "lowPolyVertices": 115003,
+      "inventoryCardUrl": "karta-MPL_W_E_864.pdf"
     },
     {
       "id": "MPŁ_W_E_865",
@@ -522,7 +525,8 @@
       "glbSizeMb": 12.94,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 219999,
-      "lowPolyVertices": 109994
+      "lowPolyVertices": 109994,
+      "inventoryCardUrl": "karta-MPL_W_E_865.pdf"
     },
     {
       "id": "MPŁW_E_869",
@@ -613,7 +617,7 @@
         ],
         "medianDeviationMm": 0.0548,
         "p95DeviationMm": 0.093,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -655,7 +659,8 @@
       "glbSizeMb": 14.19,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 250000,
-      "lowPolyVertices": 125004
+      "lowPolyVertices": 125004,
+      "inventoryCardUrl": "karta-MPLW_E_869.pdf"
     },
     {
       "id": "MPŁW_E_1073",
@@ -746,7 +751,7 @@
         ],
         "medianDeviationMm": 0.0473,
         "p95DeviationMm": 0.0834,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -788,7 +793,8 @@
       "glbSizeMb": 12.83,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 219999,
-      "lowPolyVertices": 110001
+      "lowPolyVertices": 110001,
+      "inventoryCardUrl": "karta-MPLW_E_1073.pdf"
     },
     {
       "id": "MPŁW_E_1085",
@@ -879,7 +885,7 @@
         ],
         "medianDeviationMm": 0.0871,
         "p95DeviationMm": 0.1509,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -921,7 +927,8 @@
       "glbSizeMb": 14.97,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 280000,
-      "lowPolyVertices": 139995
+      "lowPolyVertices": 139995,
+      "inventoryCardUrl": "karta-MPLW_E_1085.pdf"
     },
     {
       "id": "MPŁW_E_1189",
@@ -1012,7 +1019,7 @@
         ],
         "medianDeviationMm": 0.0639,
         "p95DeviationMm": 0.1071,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -1054,7 +1061,8 @@
       "glbSizeMb": 13.98,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 250000,
-      "lowPolyVertices": 125000
+      "lowPolyVertices": 125000,
+      "inventoryCardUrl": "karta-MPLW_E_1189.pdf"
     },
     {
       "id": "MPŁW_E_1193",
@@ -1180,7 +1188,8 @@
           "url": "objects/MPLW_E_1193/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola domknięcia podstawy (Z = 0) płaską ścianką z proceduralną teksturą słojów drewna."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-MPLW_E_1193.pdf"
     },
     {
       "id": "MPŁW_E_1194",
@@ -1271,7 +1280,7 @@
         ],
         "medianDeviationMm": 0.0603,
         "p95DeviationMm": 0.0975,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -1313,7 +1322,8 @@
       "glbSizeMb": 13.51,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 240000,
-      "lowPolyVertices": 120003
+      "lowPolyVertices": 120003,
+      "inventoryCardUrl": "karta-MPLW_E_1194.pdf"
     },
     {
       "id": "MPŁW_E_1195",
@@ -1439,7 +1449,8 @@
           "url": "objects/MPLW_E_1195/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola domknięcia podstawy (Z = 0) płaską ścianką z proceduralną teksturą słojów drewna."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-MPLW_E_1195.pdf"
     },
     {
       "id": "MPŁW_E_1196",
@@ -1572,7 +1583,8 @@
       "glbSizeMb": 14.77,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 230000,
-      "lowPolyVertices": 115002
+      "lowPolyVertices": 115002,
+      "inventoryCardUrl": "karta-MPLW_E_1196.pdf"
     },
     {
       "id": "MPŁW_E_1197",
@@ -1698,7 +1710,8 @@
           "url": "objects/MPLW_E_1197/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola domknięcia podstawy (Z = 0) płaską ścianką z proceduralną teksturą słojów drewna."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-MPLW_E_1197.pdf"
     },
     {
       "id": "MPŁW_E_1198",
@@ -1789,7 +1802,7 @@
         ],
         "medianDeviationMm": 0.0824,
         "p95DeviationMm": 0.1384,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -1831,7 +1844,8 @@
       "glbSizeMb": 15.43,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 269999,
-      "lowPolyVertices": 134996
+      "lowPolyVertices": 134996,
+      "inventoryCardUrl": "karta-MPLW_E_1198.pdf"
     },
     {
       "id": "MPŁW_E_1211",
@@ -1922,7 +1936,7 @@
         ],
         "medianDeviationMm": 0.0485,
         "p95DeviationMm": 0.0787,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -1964,7 +1978,8 @@
       "glbSizeMb": 13.29,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 220000,
-      "lowPolyVertices": 109989
+      "lowPolyVertices": 109989,
+      "inventoryCardUrl": "karta-MPLW_E_1211.pdf"
     },
     {
       "id": "MPŁW_E_1213",
@@ -2055,7 +2070,7 @@
         ],
         "medianDeviationMm": 0.0524,
         "p95DeviationMm": 0.0864,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2097,7 +2112,8 @@
       "glbSizeMb": 12.2,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
-      "lowPolyVertices": 105066
+      "lowPolyVertices": 105066,
+      "inventoryCardUrl": "karta-MPLW_E_1213.pdf"
     },
     {
       "id": "MPŁW_E_1271",
@@ -2188,7 +2204,7 @@
         ],
         "medianDeviationMm": 0.078,
         "p95DeviationMm": 0.1325,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2230,7 +2246,8 @@
       "glbSizeMb": 13.61,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 260000,
-      "lowPolyVertices": 130001
+      "lowPolyVertices": 130001,
+      "inventoryCardUrl": "karta-MPLW_E_1271.pdf"
     },
     {
       "id": "MPŁW_E_1272",
@@ -2321,7 +2338,7 @@
         ],
         "medianDeviationMm": 0.0909,
         "p95DeviationMm": 0.1504,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2363,7 +2380,8 @@
       "glbSizeMb": 13.19,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 259999,
-      "lowPolyVertices": 129996
+      "lowPolyVertices": 129996,
+      "inventoryCardUrl": "karta-MPLW_E_1272.pdf"
     },
     {
       "id": "MPŁW_E_1482",
@@ -2454,7 +2472,7 @@
         ],
         "medianDeviationMm": 0.0616,
         "p95DeviationMm": 0.1076,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2496,7 +2514,8 @@
       "glbSizeMb": 11.03,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
-      "lowPolyVertices": 104998
+      "lowPolyVertices": 104998,
+      "inventoryCardUrl": "karta-MPLW_E_1482.pdf"
     },
     {
       "id": "MPŁ_W_E_1483",
@@ -2587,7 +2606,7 @@
         ],
         "medianDeviationMm": 0.056,
         "p95DeviationMm": 0.0907,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2629,7 +2648,8 @@
       "glbSizeMb": 12.64,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 250000,
-      "lowPolyVertices": 124998
+      "lowPolyVertices": 124998,
+      "inventoryCardUrl": "karta-MPL_W_E_1483.pdf"
     },
     {
       "id": "MPŁ_W_E_1484",
@@ -2720,7 +2740,7 @@
         ],
         "medianDeviationMm": 0.0521,
         "p95DeviationMm": 0.0851,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2762,7 +2782,8 @@
       "glbSizeMb": 11.74,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
-      "lowPolyVertices": 105002
+      "lowPolyVertices": 105002,
+      "inventoryCardUrl": "karta-MPL_W_E_1484.pdf"
     },
     {
       "id": "MPŁW_E_1485",
@@ -2853,7 +2874,7 @@
         ],
         "medianDeviationMm": 0.062,
         "p95DeviationMm": 0.1028,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -2895,7 +2916,8 @@
       "glbSizeMb": 13.35,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 230000,
-      "lowPolyVertices": 114998
+      "lowPolyVertices": 114998,
+      "inventoryCardUrl": "karta-MPLW_E_1485.pdf"
     },
     {
       "id": "MPŁ_W_E_1486",
@@ -2986,7 +3008,7 @@
         ],
         "medianDeviationMm": 0.0598,
         "p95DeviationMm": 0.0955,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -3028,7 +3050,8 @@
       "glbSizeMb": 13.35,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 229999,
-      "lowPolyVertices": 115002
+      "lowPolyVertices": 115002,
+      "inventoryCardUrl": "karta-MPL_W_E_1486.pdf"
     },
     {
       "id": "MPŁ_W_E_1488",
@@ -3119,7 +3142,7 @@
         ],
         "medianDeviationMm": 0.0525,
         "p95DeviationMm": 0.0873,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -3161,7 +3184,8 @@
       "glbSizeMb": 11.78,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 210000,
-      "lowPolyVertices": 105002
+      "lowPolyVertices": 105002,
+      "inventoryCardUrl": "karta-MPL_W_E_1488.pdf"
     },
     {
       "id": "MPŁW_E_1489",
@@ -3252,7 +3276,7 @@
         ],
         "medianDeviationMm": 0.0663,
         "p95DeviationMm": 0.1088,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -3294,7 +3318,8 @@
       "glbSizeMb": 12.93,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 239999,
-      "lowPolyVertices": 120000
+      "lowPolyVertices": 120000,
+      "inventoryCardUrl": "karta-MPLW_E_1489.pdf"
     },
     {
       "id": "MPŁW_E_1491",
@@ -3385,7 +3410,7 @@
         ],
         "medianDeviationMm": 0.0508,
         "p95DeviationMm": 0.0843,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -3427,7 +3452,8 @@
       "glbSizeMb": 13.69,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 269999,
-      "lowPolyVertices": 135000
+      "lowPolyVertices": 135000,
+      "inventoryCardUrl": "karta-MPLW_E_1491.pdf"
     },
     {
       "id": "MPŁ_W_E_1492",
@@ -3518,7 +3544,7 @@
         ],
         "medianDeviationMm": 0.0492,
         "p95DeviationMm": 0.0787,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -3560,7 +3586,8 @@
       "glbSizeMb": 11.67,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 219999,
-      "lowPolyVertices": 110000
+      "lowPolyVertices": 110000,
+      "inventoryCardUrl": "karta-MPL_W_E_1492.pdf"
     },
     {
       "id": "MPŁW_E_1496",
@@ -3693,7 +3720,8 @@
       "glbSizeMb": 11.45,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
-      "lowPolyVertices": 104996
+      "lowPolyVertices": 104996,
+      "inventoryCardUrl": "karta-MPLW_E_1496.pdf"
     },
     {
       "id": "MPŁ_W_E_1510",
@@ -3784,7 +3812,7 @@
         ],
         "medianDeviationMm": 0.0503,
         "p95DeviationMm": 0.0815,
-        "withinTolerancePct": 100.0
+        "withinTolerancePct": 100
       },
       "qaImages": [
         {
@@ -3826,7 +3854,8 @@
       "glbSizeMb": 11.77,
       "plySizeMb": 7.87,
       "lowPolyTriangles": 220000,
-      "lowPolyVertices": 110001
+      "lowPolyVertices": 110001,
+      "inventoryCardUrl": "karta-MPL_W_E_1510.pdf"
     },
     {
       "id": "MPŁW_E_1582",
@@ -4078,7 +4107,8 @@
           "url": "objects/H_III_82/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola otwartego spodu podstawy (Z = 0) bez sztucznego zaślepiania."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_82.pdf"
     },
     {
       "id": "H_III_84",
@@ -4204,7 +4234,8 @@
           "url": "objects/H_III_84/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola otwartego spodu podstawy (Z = 0) bez sztucznego zaślepiania."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_84.pdf"
     },
     {
       "id": "H_III_86",
@@ -4330,7 +4361,8 @@
           "url": "objects/H_III_86/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola otwartego spodu podstawy (Z = 0) i oczyszczonych nóżek bez śladów stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_86.pdf"
     },
     {
       "id": "H_III_92",
@@ -4456,7 +4488,8 @@
           "url": "objects/H_III_92/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola otwartego spodu podstawy (Z = 0 mm) i wyrównanego rantu bez śladów stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_92.pdf"
     },
     {
       "id": "H_III_96",
@@ -4582,7 +4615,8 @@
           "url": "objects/H_III_96/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola otwartego spodu podstawy (Z = 0 mm) i wyrównanego rantu bez śladów stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_96.pdf"
     },
     {
       "id": "H_III_130",
@@ -4708,7 +4742,8 @@
           "url": "objects/H_III_130/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola otwartego spodu podstawy (Z = 0 mm) i 4 kulistych nóżek bez śladów stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_130.pdf"
     },
     {
       "id": "H_III_00",
@@ -4834,7 +4869,8 @@
           "url": "objects/H_III_00/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_00.pdf"
     },
     {
       "id": "H_III_15",
@@ -4960,7 +4996,8 @@
           "url": "objects/H_III_15/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_15.pdf"
     },
     {
       "id": "H_III_17",
@@ -5086,7 +5123,8 @@
           "url": "objects/H_III_17/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_17.pdf"
     },
     {
       "id": "H_III_23",
@@ -5212,7 +5250,8 @@
           "url": "objects/H_III_23/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_23.pdf"
     },
     {
       "id": "H_III_26",
@@ -5338,7 +5377,8 @@
           "url": "objects/H_III_26/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_26.pdf"
     },
     {
       "id": "H_III_31",
@@ -5464,7 +5504,8 @@
           "url": "objects/H_III_31/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_31.pdf"
     },
     {
       "id": "H_III_39",
@@ -5590,7 +5631,8 @@
           "url": "objects/H_III_39/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_39.pdf"
     },
     {
       "id": "H_III_40",
@@ -5716,7 +5758,8 @@
           "url": "objects/H_III_40/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_40.pdf"
     },
     {
       "id": "H_III_44",
@@ -5842,7 +5885,8 @@
           "url": "objects/H_III_44/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_44.pdf"
     },
     {
       "id": "H_III_60",
@@ -5968,7 +6012,8 @@
           "url": "objects/H_III_60/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_60.pdf"
     },
     {
       "id": "H_III_80",
@@ -6094,7 +6139,8 @@
           "url": "objects/H_III_80/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_80.pdf"
     },
     {
       "id": "H_III_83",
@@ -6220,7 +6266,8 @@
           "url": "objects/H_III_83/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_83.pdf"
     },
     {
       "id": "H_III_86 (menora)",
@@ -6472,7 +6519,8 @@
           "url": "objects/H_III_87/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_87.pdf"
     },
     {
       "id": "H_III_91",
@@ -6588,7 +6636,8 @@
           "caption": "Poprzednia wersja. Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "archiveDownloadNote": "Najnowsze pliki High Poly i XYZ opisane na tej stronie są w lokalnym archiwum produkcyjnym."
+      "archiveDownloadNote": "Najnowsze pliki High Poly i XYZ opisane na tej stronie są w lokalnym archiwum produkcyjnym.",
+      "inventoryCardUrl": "karta-H_III_91.pdf"
     },
     {
       "id": "H_III_99",
@@ -6714,7 +6763,8 @@
           "url": "objects/H_III_99/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_99.pdf"
     },
     {
       "id": "H_III_106",
@@ -6840,7 +6890,8 @@
           "url": "objects/H_III_106/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_106.pdf"
     },
     {
       "id": "H_III_131",
@@ -6966,7 +7017,8 @@
           "url": "objects/H_III_131/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_131.pdf"
     },
     {
       "id": "H_III_138",
@@ -7092,7 +7144,8 @@
           "url": "objects/H_III_138/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_138.pdf"
     },
     {
       "id": "H_III_139",
@@ -7218,7 +7271,8 @@
           "url": "objects/H_III_139/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_139.pdf"
     },
     {
       "id": "H_III_156",
@@ -7344,7 +7398,8 @@
           "url": "objects/H_III_156/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_156.pdf"
     },
     {
       "id": "H_III_160",
@@ -7363,8 +7418,8 @@
       "manifestUrl": "objects/H_III_160/qa/H_III_160_wykaz_plikow.txt",
       "dimensionsMm": {
         "height": 409.1,
-        "width": 320.0,
-        "depth": 320.0,
+        "width": 320,
+        "depth": 320,
         "label": "409,10 × 320,00 × 320,00 mm"
       },
       "specs": {
@@ -7470,7 +7525,8 @@
           "url": "objects/H_III_160/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_160.pdf"
     },
     {
       "id": "H_III_161",
@@ -7489,8 +7545,8 @@
       "manifestUrl": "objects/H_III_161/qa/H_III_161_wykaz_plikow.txt",
       "dimensionsMm": {
         "height": 464.84,
-        "width": 244.0,
-        "depth": 244.0,
+        "width": 244,
+        "depth": 244,
         "label": "464,84 × 244,00 × 244,00 mm"
       },
       "specs": {
@@ -7596,7 +7652,8 @@
           "url": "objects/H_III_161/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_161.pdf"
     },
     {
       "id": "H_III_163",
@@ -7722,7 +7779,8 @@
           "url": "objects/H_III_163/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_163.pdf"
     },
     {
       "id": "H_III_164",
@@ -7848,7 +7906,8 @@
           "url": "objects/H_III_164/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_164.pdf"
     },
     {
       "id": "H_III_169",
@@ -7974,7 +8033,8 @@
           "url": "objects/H_III_169/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_169.pdf"
     },
     {
       "id": "H_III_193",
@@ -8100,7 +8160,8 @@
           "url": "objects/H_III_193/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_193.pdf"
     },
     {
       "id": "H_III_219",
@@ -8226,7 +8287,8 @@
           "url": "objects/H_III_219/qa/assets/glb_overview_bottom.png",
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
-      ]
+      ],
+      "inventoryCardUrl": "karta-H_III_219.pdf"
     }
   ]
 }

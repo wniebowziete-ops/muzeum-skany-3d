@@ -52,11 +52,6 @@ const rulerStatus = document.getElementById('rulerStatus');
 const rulerResult = document.getElementById('rulerResult');
 const clearRulerBtn = document.getElementById('clearRulerBtn');
 
-const lightbox = document.getElementById('lightbox');
-const lightboxImg = document.getElementById('lightboxImg');
-const lightboxTitle = document.getElementById('lightboxTitle');
-const lightboxCaption = document.getElementById('lightboxCaption');
-const lightboxCloseBtn = document.getElementById('lightboxCloseBtn');
 
 const catalogDrawer = document.getElementById('catalogDrawer');
 const catalogCloseBtn = document.getElementById('catalogCloseBtn');
@@ -185,7 +180,6 @@ let catalogData = null;
 let currentObject = null;
 let currentIndex = 0;
 let displayMode = 'mesh'; // 'mesh' | 'pointcloud'
-let activeTab = 'specs'; // 'specs' | 'qa'
 let cachedMeshGroup = null;
 let cachedPointCloudGroup = null;
 let pendingMeshPromise = null;
@@ -540,12 +534,10 @@ function readUrlState() {
   const params = new URLSearchParams(window.location.search);
   const rawObj = params.get('obiekt') || params.get('object') || '';
   const rawMode = params.get('tryb') || params.get('mode') || '';
-  const rawTab = params.get('karta') || params.get('tab') || '';
 
   return {
     objKey: rawObj.trim(),
-    mode: rawMode === 'chmura' || rawMode === 'pointcloud' ? 'pointcloud' : 'mesh',
-    tab: rawTab === 'qa' ? 'qa' : 'specs'
+    mode: rawMode === 'chmura' || rawMode === 'pointcloud' ? 'pointcloud' : 'mesh'
   };
 }
 
@@ -558,14 +550,11 @@ function syncUrlState(mode = 'replace') {
   } else {
     url.searchParams.delete('tryb');
   }
-  if (activeTab === 'qa') {
-    url.searchParams.set('karta', 'qa');
-  } else {
-    url.searchParams.delete('karta');
-  }
+  url.searchParams.delete('karta');
+  url.searchParams.delete('tab');
 
   const nextUrl = `${url.pathname}${url.search}${url.hash}`;
-  const state = { slug: currentObject.slug, mode: displayMode, tab: activeTab };
+  const state = { slug: currentObject.slug, mode: displayMode };
   if (mode === 'push') {
     history.pushState(state, '', nextUrl);
   } else {
@@ -582,85 +571,6 @@ function findObjectByKey(key) {
     ) || null
   );
 }
-
-// --- Sidebar Tabs (WAI-ARIA Keyboard Support) ---
-const tabButtons = Array.from(document.querySelectorAll('.tab-btn'));
-
-function activateTab(tab, { focusButton = false, updateUrl = true } = {}) {
-  activeTab = tab === 'qa' ? 'qa' : 'specs';
-  tabButtons.forEach((b) => {
-    const active = b.dataset.tab === activeTab;
-    b.classList.toggle('active', active);
-    b.setAttribute('aria-selected', String(active));
-    b.tabIndex = active ? 0 : -1;
-    if (active && focusButton) {
-      b.focus();
-    }
-  });
-  document.getElementById('tabSpecs').classList.toggle('active', activeTab === 'specs');
-  document.getElementById('tabQa').classList.toggle('active', activeTab === 'qa');
-  if (updateUrl) {
-    syncUrlState('replace');
-  }
-}
-
-tabButtons.forEach((btn, idx) => {
-  btn.addEventListener('click', () => activateTab(btn.dataset.tab));
-  btn.addEventListener('keydown', (e) => {
-    let targetIdx = null;
-    if (e.key === 'ArrowRight') targetIdx = (idx + 1) % tabButtons.length;
-    else if (e.key === 'ArrowLeft') targetIdx = (idx - 1 + tabButtons.length) % tabButtons.length;
-    else if (e.key === 'Home') targetIdx = 0;
-    else if (e.key === 'End') targetIdx = tabButtons.length - 1;
-
-    if (targetIdx !== null) {
-      e.preventDefault();
-      activateTab(tabButtons[targetIdx].dataset.tab, { focusButton: true });
-    }
-  });
-});
-
-// --- Native Lightbox Dialog ---
-function openLightbox(title, url, caption, triggerEl = null) {
-  lastLightboxTrigger = triggerEl || document.activeElement;
-  lightboxTitle.textContent = title;
-  lightboxImg.src = url;
-  lightboxImg.alt = title;
-  lightboxCaption.textContent = caption || '';
-  if (typeof lightbox.showModal === 'function') {
-    lightbox.showModal();
-  } else {
-    lightbox.setAttribute('open', '');
-  }
-  lightboxCloseBtn.focus();
-}
-
-function closeLightbox() {
-  if (typeof lightbox.close === 'function' && lightbox.open) {
-    lightbox.close();
-  } else {
-    lightbox.removeAttribute('open');
-    lightboxImg.src = '';
-    if (lastLightboxTrigger && typeof lastLightboxTrigger.focus === 'function') {
-      lastLightboxTrigger.focus();
-    }
-  }
-}
-
-lightboxCloseBtn.addEventListener('click', closeLightbox);
-lightbox.addEventListener('click', (e) => {
-  if (e.target === lightbox) {
-    closeLightbox();
-  }
-});
-lightbox.addEventListener('close', () => {
-  lightboxImg.src = '';
-  const target = lastLightboxTrigger;
-  lastLightboxTrigger = null;
-  if (target && typeof target.focus === 'function') {
-    target.focus();
-  }
-});
 
 // --- Visual Catalog Drawer ---
 function getObjectThumbnailUrl(obj) {
@@ -903,59 +813,8 @@ canvas.addEventListener('pointerup', (e) => {
   requestRender();
 });
 
-// --- Archive URLs & Downloads ---
-function resolveArchiveUrl(relPath) {
-  const base = (catalogData?.archiveBaseUrl || '').replace(/\/+$/, '');
-  if (!base) return relPath;
-  return `${base}/${String(relPath || '').replace(/^\/+/, '')}`;
-}
-
 function bindUnits(text) {
   return String(text || '').replace(/ (?=(?:mm|MB|GB|GiB)\b)/g, '\u00A0');
-}
-
-function shortenSizeLabel(raw, fallback) {
-  if (!raw) return fallback;
-  const firstPart = String(raw).split('/')[0].trim();
-  const m = firstPart.match(/[\d.,]+\s*(?:MB|GB|GiB)/i);
-  return m ? m[0] : fallback;
-}
-
-function showHighPolyNotice(label, url) {
-  const notice = document.getElementById('highPolyNotice');
-  if (!notice) return;
-  notice.innerHTML = '';
-  const strong = document.createElement('strong');
-  strong.textContent = `${label} (> 100 MB): `;
-  const span = document.createElement('span');
-  span.textContent = 'plik pełnej rozdzielczości nie jest hostowany w tym publicznym repozytorium i znajduje się w lokalnym archiwum produkcyjnym (ścieżka: ';
-  const code = document.createElement('code');
-  code.textContent = url;
-  const end = document.createTextNode(').');
-  notice.append(strong, span, code, end);
-  notice.classList.remove('hidden');
-}
-
-async function handleHighPolyDownload(e, label, url) {
-  e.preventDefault();
-  if (!url || url === '#') return;
-  const notice = document.getElementById('highPolyNotice');
-  if (notice) notice.classList.add('hidden');
-  try {
-    const res = await fetch(url, { method: 'HEAD' });
-    if (res.ok) {
-      const a = document.createElement('a');
-      a.href = url;
-      a.download = '';
-      document.body.appendChild(a);
-      a.click();
-      a.remove();
-      return;
-    }
-  } catch {
-    // Fallback to archival notice when file is not served from current static origin
-  }
-  showHighPolyNotice(label, url);
 }
 
 // --- Sidebar & Stage Header Population ---
@@ -976,169 +835,17 @@ function populateSidebar(obj, idx, total) {
   document.getElementById('objIdBadge').textContent = obj.id;
   document.getElementById('objCategory').textContent = obj.category;
   document.getElementById('objTitle').textContent = obj.title;
-  document.getElementById('objAuthor').textContent = `${obj.author} • ${obj.material}`;
+  document.getElementById('objAuthor').textContent = obj.author || 'Brak danych';
+  document.getElementById('objMaterial').textContent = obj.material || 'Brak danych';
+  document.getElementById('kpiDims').textContent = bindUnits(obj.dimensionsMm?.label || 'Brak danych');
 
-  const qaMiniBadge = document.getElementById('objQaBadge');
-  const qaMiniText = document.getElementById('objQaBadgeText');
-  if (qaMiniBadge && qaMiniText) {
-    const allPass = (obj.qa?.sections || []).every((s) => String(s.status).toUpperCase().includes('PASS'));
-    qaMiniText.textContent = allPass ? 'QA PASS' : (obj.qa?.status || 'QA');
-    qaMiniBadge.classList.toggle('hidden', !obj.qa);
-  }
-
-  document.getElementById('kpiDims').textContent = bindUnits(obj.dimensionsMm.label);
-  document.getElementById('kpiGlb').textContent = bindUnits(`${obj.specs.lowPolyGlb.triangles}\n${obj.specs.lowPolyGlb.fileSize}`);
-  document.getElementById('kpiCloudFull').textContent = obj.specs.pointCloud.pointsFull;
-  document.getElementById('kpiDeviation').textContent = bindUnits(
-    obj.specs.deviation
-      ? `${obj.specs.deviation.median}\n(${obj.specs.deviation.within1mm})`
-      : `${obj.specs.pointCloud.pointsWeb}\n${obj.specs.pointCloud.webFileSize}`
-  );
-
-  const specRows = [
-    ['Digitalizacja i oprogramowanie', obj.specs.digitization],
-    ['Skala i kalibracja', obj.specs.scaleMethod],
-    [
-      'Chmura punktów (wg specyfikacji)',
-      `Format: ${obj.specs.pointCloud.format} • Archiwum: ${obj.specs.pointCloud.pointsFull} (${obj.specs.pointCloud.fullSpacing}) • Podgląd webowy: ${obj.specs.pointCloud.pointsWeb} (${obj.specs.pointCloud.webSpacing}) • ${obj.specs.pointCloud.specLimit}`
-    ],
-    [
-      'Model użytkowy LowPoly (GLB)',
-      `${obj.specs.lowPolyGlb.triangles}, ${obj.specs.lowPolyGlb.vertices} • ${obj.specs.lowPolyGlb.fileSize} • tekstura ${obj.specs.lowPolyGlb.texture}`
-    ],
-    ...(obj.specs.deviation
-      ? [[
-          'Odchyłka LowPoly vs HighPoly',
-          `Mediana: ${obj.specs.deviation.median} • P95: ${obj.specs.deviation.p95} • ${obj.specs.deviation.within1mm}`
-        ]]
-      : []),
-    [
-      'Model archiwalny HighPoly',
-      `${obj.specs.highPoly.triangles}, ${obj.specs.highPoly.vertices} • ${obj.specs.highPoly.fileSize} • tekstura ${obj.specs.highPoly.texture}`
-    ],
-    ['Eksport geometrii (STL)', `${obj.specs.stl.triangles} • ${obj.specs.stl.fileSize}`],
-    ['Powierzchnie uzupełniane', obj.specs.filledAreas]
-  ];
-
-  const specsList = document.getElementById('specsList');
-  specsList.innerHTML = '';
-  for (const [label, value] of specRows) {
-    const row = document.createElement('div');
-    row.className = 'spec-row';
-    const dt = document.createElement('dt');
-    dt.textContent = label;
-    const dd = document.createElement('dd');
-    dd.textContent = value;
-    row.append(dt, dd);
-    specsList.appendChild(row);
-  }
-
-  const highPolyRel = obj.highPolyUrl || `objects/${obj.slug}/highpoly/${obj.slug}_highpoly.zip`;
-  const highPolyPcRel = obj.highPolyPointCloudUrl || `objects/${obj.slug}/highpoly/${obj.slug}_chmura_punktow_highpoly.xyz`;
-  const highPolyHref = obj.archiveDownloadNote ? null : resolveArchiveUrl(highPolyRel);
-  const highPolyPcHref = obj.archiveDownloadNote ? null : resolveArchiveUrl(highPolyPcRel);
-
-  document.getElementById('dlGlb').href = obj.glbUrl;
-  document.getElementById('dlGlbMeta').textContent = shortenSizeLabel(obj.specs?.lowPolyGlb?.fileSize, 'GLB');
-  document.getElementById('dlPly').href = obj.pointCloudUrl;
-  document.getElementById('dlPlyMeta').textContent = shortenSizeLabel(obj.specs?.pointCloud?.webFileSize, 'PLY');
-
-  const dlHighPoly = document.getElementById('dlHighPoly');
-  dlHighPoly.href = highPolyHref || "#";
-  dlHighPoly.onclick = (e) => handleHighPolyDownload(e, 'Model 3D HighPoly', highPolyHref);
-  document.getElementById('dlHighPolyMeta').textContent = `${shortenSizeLabel(obj.specs?.highPoly?.fileSize, 'OBJ')} • OBJ+8K`;
-
-  const dlPcHighPoly = document.getElementById('dlPointCloudHighPoly');
-  dlPcHighPoly.href = highPolyPcHref || "#";
-  dlPcHighPoly.onclick = (e) => handleHighPolyDownload(e, 'Chmura HighPoly (XYZ)', highPolyPcHref);
-  const ptsFullShort = String(obj.specs?.pointCloud?.pointsFull || 'HighPoly').replace(' pkt RGB', ' pkt').replace(' 000 000', ' mln');
-  document.getElementById('dlPointCloudHighPolyMeta').textContent = `${ptsFullShort} • ${shortenSizeLabel(obj.specs?.pointCloud?.fullFileSize, 'XYZ')}`;
-
-  document.getElementById('dlJson').href = obj.metadataUrl;
-
-  const qaReportHref = obj.qaReportUrl || '#';
-  document.getElementById('dlQaHtml').href = qaReportHref;
-  document.getElementById('dlQaHtmlTab').href = qaReportHref;
-  document.getElementById('dlManifest').href = obj.manifestUrl || '#';
-
-  const highPolyNotice = document.getElementById('highPolyNotice');
-  if (highPolyNotice) highPolyNotice.classList.add('hidden');
-
-  const archiveNote = document.getElementById('archiveNote');
-  if (archiveNote && obj.archiveDownloadNote) {
-    archiveNote.textContent = obj.archiveDownloadNote;
-  } else if (archiveNote) {
-    const hpSz = shortenSizeLabel(obj.specs?.highPoly?.fileSize, 'HighPoly OBJ');
-    const stlSz = shortenSizeLabel(obj.specs?.stl?.fileSize, 'STL');
-    const xyzSz = shortenSizeLabel(obj.specs?.pointCloud?.fullFileSize, 'XYZ');
-    archiveNote.innerHTML = '';
-    archiveNote.append(
-      document.createTextNode('Pełne pakiety źródłowe HighPoly ('),
-      Object.assign(document.createElement('code'), { textContent: `OBJ ${hpSz}` }),
-      document.createTextNode(', '),
-      Object.assign(document.createElement('code'), { textContent: `STL ${stlSz}` }),
-      document.createTextNode(', '),
-      Object.assign(document.createElement('code'), { textContent: `XYZ ${xyzSz}` }),
-      document.createTextNode(') przekraczają limit podglądu sieciowego i przechowywane są w lokalnym archiwum produkcyjnym.')
-    );
-  }
-
-  const qaStatusText = document.getElementById('qaStatusText');
-  qaStatusText.textContent = obj.qa?.status || 'Brak danych raportu QA';
-
-  const qaSectionsList = document.getElementById('qaSectionsList');
-  qaSectionsList.innerHTML = '';
-  for (const sec of obj.qa?.sections || []) {
-    const item = document.createElement('div');
-    item.className = 'qa-section-item';
-
-    const head = document.createElement('div');
-    head.className = 'qa-section-head';
-    const titleEl = document.createElement('span');
-    titleEl.className = 'qa-section-title';
-    titleEl.textContent = sec.title;
-    const badgeEl = document.createElement('span');
-    badgeEl.className = 'qa-pass-badge';
-    const isPass = String(sec.status).toUpperCase().includes('PASS');
-    badgeEl.textContent = isPass ? `✓ ${sec.status}` : sec.status;
-    head.append(titleEl, badgeEl);
-
-    const detailEl = document.createElement('p');
-    detailEl.className = 'qa-section-detail';
-    detailEl.textContent = sec.detail;
-
-    item.append(head, detailEl);
-    qaSectionsList.appendChild(item);
-  }
-
-  const qaGallery = document.getElementById('qaGallery');
-  qaGallery.innerHTML = '';
-  for (const item of obj.qaImages || []) {
-    const card = document.createElement('button');
-    card.type = 'button';
-    card.className = 'qa-card';
-
-    const imgWrap = document.createElement('div');
-    imgWrap.className = 'qa-card-img-wrap';
-    const img = document.createElement('img');
-    img.src = item.url;
-    img.alt = '';
-    img.loading = 'lazy';
-    imgWrap.appendChild(img);
-
-    const body = document.createElement('div');
-    body.className = 'qa-card-body';
-    const titleEl = document.createElement('div');
-    titleEl.className = 'qa-card-title';
-    titleEl.textContent = item.title;
-    const capEl = document.createElement('div');
-    capEl.className = 'qa-card-caption';
-    capEl.textContent = item.caption;
-    body.append(titleEl, capEl);
-
-    card.append(imgWrap, body);
-    card.addEventListener('click', () => openLightbox(item.title, item.url, item.caption, card));
-    qaGallery.appendChild(card);
+  const inventoryDocument = document.getElementById('inventoryDocument');
+  const inventoryLink = document.getElementById('inventoryLink');
+  inventoryDocument.hidden = !obj.inventoryCardUrl;
+  if (obj.inventoryCardUrl) {
+    inventoryLink.href = obj.inventoryCardUrl;
+  } else {
+    inventoryLink.removeAttribute('href');
   }
 }
 
@@ -1506,9 +1213,8 @@ nextObjectBtn.addEventListener('click', () => stepObject(1));
 
 window.addEventListener('popstate', () => {
   if (!catalogData?.objects?.length) return;
-  const { objKey, mode, tab } = readUrlState();
+  const { objKey, mode } = readUrlState();
   const targetObj = findObjectByKey(objKey) || catalogData.objects[0];
-  activateTab(tab, { focusButton: false, updateUrl: false });
 
   if (currentObject && targetObj.slug === currentObject.slug) {
     if (displayMode !== mode) {
@@ -1567,15 +1273,14 @@ async function init() {
       return;
     }
 
-    const { objKey, mode, tab } = readUrlState();
+    const { objKey, mode } = readUrlState();
     const initialObj = findObjectByKey(objKey) || objects[0];
-    activateTab(tab, { focusButton: false, updateUrl: false });
 
     resizeRenderer();
     await loadObject(initialObj, {
       pushHistory: false,
       targetMode: mode,
-      updateUrl: Boolean(objKey || mode !== 'mesh' || tab !== 'specs')
+      updateUrl: Boolean(objKey || mode !== 'mesh')
     });
   } catch (err) {
     console.error('Błąd ładowania objects.json:', err);

@@ -1615,3 +1615,39 @@ html[data-theme="dark"] .theme-icon-light {
     width: 104px;
   }
 }
+
+/* Public museum catalogue */
+:root {
+  --bg: #f3f6f8;
+  --bg-elev: #fff;
+  --bg-recessed: #e8eff4;
+  --accent: #13658f;
+  --accent-hover: #104c6a;
+  --accent-ink: #fff;
+  --accent-soft: #dceef8;
+  --font-display: var(--font-text);
+}
+html[data-theme="dark"] {
+  --accent: #8bd1f4;
+  --accent-hover: #b6e4ff;
+}
+.brand { min-width: 0; }
+.museum-link {
+  display: inline-block;
+  padding-block: 4px;
+  color: var(--accent);
+  text-underline-offset: .15em;
+}
+.inventory-card { padding: 1rem; }
+.inventory-card h3 { margin: 0 0 .75rem; font-size: 1.15rem; }
+.inventory-fields { margin: 0; }
+.inventory-fields div { padding-block: .65rem; border-top: 1px solid var(--border-strong); }
+.inventory-fields dt { font-weight: 600; }
+.inventory-fields dd { margin: .2rem 0 0; overflow-wrap: anywhere; }
+.inventory-document a { display: inline-flex; min-height: 44px; align-items: center; color: var(--accent); }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+button, select { min-height: 24px; }
+@media (max-width: 600px) {
+  .museum-link { white-space: normal; }
+  .inventory-card { padding-inline: .75rem; }
+}
