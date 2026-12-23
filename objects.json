@@ -1,5 +1,5 @@
 {
-  "collectionTitle": "Cyfrowe Archiwum Muzealne 3D",
+  "collectionTitle": "i-Muzeum Włodawa. Digitalizacja i udostępnienie zbiorów Muzeum – Zespołu Synagogalnego we Włodawie.",
   "institution": "Muzeum - Zespół Synagogalny we Włodawie",
   "archiveBaseUrl": "",
   "cacheVersion": "20261203-1821",
@@ -124,7 +124,17 @@
           "caption": "Kontrola kompletności geometrii, domknięcia podstawy (Z = 0) i ciągłości tekstury od strony tylnej."
         }
       ],
-      "inventoryCardUrl": "karta-MPLW_E_1212.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1212",
+        "Przedmiot": "Rzeźba „Agnieszka”",
+        "Materiał i technika": "Drewno lipowe, polichromowane, technika wiórowa, gładzona.",
+        "Numer inwentarzowy": "E/1212",
+        "Wymiary": "Wysokość podstawy 5 cm\nWysokość całości 24,5 cm\nWysokość postaci 18 cm\nDługość świni 12 cm\nDługość koryta 8 cm\nWysokość koguta 5,5 cm\nWysokość beczki z dzbankiem 16 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba „Agnieszka” to kompozycja wykonana z drewna lipowego, polichromowana\nfarbami wodnymi. Składa się z:\n1. podstawy o kształcie walcowatym, na górze pomalowanej zieloną farbą, zdobionej\nniebieskimi i czerwonymi liniami – nacięciami. W przedniej części znajduje się napis:\nAgnieszka na wsi monogram artysty z datą wykonania 97.\n2. stojącej postaci dziewczynki z czarnymi włosami, trzymającej zielony dzbanek. Nogi,\ndłonie i twarz pomalowane są białą farbą. Oczy duże, niebieskie z czarnymi źrenicami i\nbrwiami; usta małe, czerwone. Ubranie to: żółta, krótka spódnica i różowa bluzka.\n3. koryto w naturalnym kolorze drewna, wnętrze którego pomalowano czarną farbą.\n4. świni- bezowo szarej, stojącej przy korycie, z wyraźnie zaznaczonym ryjem, oczami i\nstojącymi uszami.\n5. koguta- biały z czerwonym grzebieniem i kolorowym ogonem (zielony, żółty, niebieski,\nczerwony)\n6. beczki klepkowej, stojącej za kogutem, na której stoi żółty dzbanek.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_862",
@@ -258,7 +268,17 @@
       "plySizeMb": 6.64,
       "lowPolyTriangles": 210000,
       "lowPolyVertices": 105000,
-      "inventoryCardUrl": "karta-MPL_W_E_862.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-862",
+        "Przedmiot": "Rzeźba „Grajek z altówką”",
+        "Materiał i technika": "Drewno surowe, lipowe. Technika wiórowa zwykła.",
+        "Numer inwentarzowy": "E/862",
+        "Wymiary": "Całkowita wysokość 23 cm\nWysokość postaci 21 cm\nDługość altówki 8,5 cm\nDługość smyczka 3 cm",
+        "Czas powstania": "ok. 1986",
+        "Opis przedmiotu": "Wykonana z jednego klocka drewna lipowego, techniką wiórową zwykłą. Na podstawie\nwysokości 2 cm umieszczona jest postać mężczyzny (wysokość 21 cm) stojącego w\nrozkroku, grającego na altówce. Ubranie jego to : długi, rozpinany z przodu na guziki\npłaszcz, wystające z pod niego długie spodnie oraz wysoki kapelusz. Twarz pociągła, z\ndługimi włosami, długim prostym nosem, wąskimi oczami i otwartymi ustami. Broda\nkrótka. W lewej ręce mężczyzna trzyma opuszczoną altówkę (długość 8,5 cm). prawa ręką\nzgięta, trzyma krótki (3 cm długości) smyczek.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_864",
@@ -392,7 +412,17 @@
       "plySizeMb": 7.26,
       "lowPolyTriangles": 229999,
       "lowPolyVertices": 115003,
-      "inventoryCardUrl": "karta-MPL_W_E_864.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-864",
+        "Przedmiot": "Rzeźba „Grajek z basem”",
+        "Materiał i technika": "Drewno surowe, technika wiórowa zwykła.",
+        "Numer inwentarzowy": "E/864",
+        "Wymiary": "Całkowita wysokość 25 cm\nWysokość postaci 22,5 cm\nDługość instrumentu 21,5 cm",
+        "Czas powstania": "ok. 1986",
+        "Opis przedmiotu": "Wykonana jest z jednego klocka drewna lipowego, techniką wiórową zwykłą. Na podstawie\nwysokości 2,5 cm umieszczona została postać mężczyzny ?(wysokości 22,5 cm), grającego\nna kontrabasie. Mężczyzna ubrany w płaszcz do kolan, długie szerokie spodnie i wysoki\nkapelusz. Instrument muzyczny (wysokości 21,5 cm) plaski, z zaznaczonymi strunami (3\npionowe nacięcia) i smyczkiem (2 ukośne nacięcia). Opuszczona prawa ręką trzyma\nsmyczek, lewa podniesiona na wysokości twarzy kontrabas. Twarz pociągła, z długim\nnosem, szeroko otwartymi ustami i wąską, długą brodą.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_865",
@@ -526,7 +556,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 219999,
       "lowPolyVertices": 109994,
-      "inventoryCardUrl": "karta-MPL_W_E_865.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-865",
+        "Przedmiot": "Rzeźba „Kowal”",
+        "Materiał i technika": "Drewno, technika wiórowa, zwykła, ryty płaskie, pokostowana.",
+        "Numer inwentarzowy": "E/865",
+        "Wymiary": "Wysokość 27 cm\nWysokość podstawy 2 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Wykonana z drewna, techniką wiórową, zwykłą, ryt plaski, pokostowana. Na podstawie\n(wysokość 2 cm ) realistycznie wyrzeźbiona jest postać kowala (wysokość całkowita 24,5\ncm). mężczyznę okrywa koszula z długimi rękawami , długie spodnie z mankietami, buty i\nfartuch. Twarz pociągła, z dużymi oczami i wąskim, długim nosem, zadartym podbródkiem.\nWłosy i wąsy krótkie (wykonane krótkimi nacięciami). Na głowie czapka z daszkiem\n„maciejówka”. Prawa ręka podniesiona, trzyma w dłoni kowalski młot. Lewa (wsparta na\nkowadle) trzyma kawałek metalu. Kowadło jest ustawione na podstawie wysokości 6,5 cm.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_869",
@@ -660,7 +700,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 250000,
       "lowPolyVertices": 125004,
-      "inventoryCardUrl": "karta-MPLW_E_869.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-869",
+        "Przedmiot": "Rzeźba „Siewca”",
+        "Materiał i technika": "Drewno surowe, technika wiórowa zwykła, ryty płaskie",
+        "Numer inwentarzowy": "E/869",
+        "Wymiary": "Wysokość całkowita 32,5 cm\nWysokość podstawy 4,5 cm\nWysokość postaci 28 cm\nDługość rąk 15 cm\nDługość marynarki 14 cm\nWysokość buta 4 cm\nDługość twarzy 5,5 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Wykonana z drewna, techniką wiórową, zwykłą, ryt plaski. Na podstawie wysokości 4,5 cm\numieszczona jest postać mężczyzny o wysokości 28 cm. postać okrywa kurtka z długimi\nrękawami i spodnie wpuszczone w wysokie buty. Na głowie czapka „maciejówka”. Twarz\npociągła z wyraźnie zaznaczonymi, podkrążonymi oczami, długim nosem i małymi ustami.\nWłosy, wąsy i broda zaznaczona wyraźnymi, pionowymi nacięciami. Prawa ręka\nopuszczona do dołu, lewa zagięta, trzyma przewieszoną płachtę.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1073",
@@ -794,7 +844,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 219999,
       "lowPolyVertices": 110001,
-      "inventoryCardUrl": "karta-MPLW_E_1073.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1073",
+        "Przedmiot": "Rzeźba „Matka Boska Kodeńska”",
+        "Materiał i technika": "Czarny dąb. Drewno surowe, niepolichromowane, gładzone.",
+        "Numer inwentarzowy": "E/1073",
+        "Wymiary": "Wysokość całkowita 34,5 cm\nDługość szaty 27 cm\nWysokość korony na głowie 2 cm\nDługość twarzy 4,5 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba wykonana z dębu czarnego, drewna bardzo twardego, który rzeźbiarz A.\nWeremczuk wydobywał z Bugu lub okolicznych bagien. Przedstawia postać Matki Boskiej\nKodeńskiej w długiej pofałdowanej szacie (pionowe pasy naciec), składającej się z sukni i\nwierzchniej peleryny. Glowa nakryta chustą. Spod peleryny wystają dłonie, z wyraźnie\nzaznaczonymi palcami, ułożone na wysokości serca. Twarz pociągła, poważna, z małymi\nustami, długim nosem i wąskimi oczami. Na głowie widoczna wysoka korona, dodatkowo\nozdobiona ukośnymi nacięciami, tworzącymi kratkę i licznymi kropkami.\nWizerunek matki Boskiej Kodeńskiej wzorowany jest na obrazie Madonny Gregoriańskiej,\nMadonny z Gwadelupy. Według podania kopie obrazu namalował na podstawie figury\nznajdującej się w Hiszpanii na polecenie papieża Grzegorza wielkiego benedyktyński\nopactwo świętego Augustyna. Przez wieki znajdował się on w Rzymie, od XVII wieku w\nKodniu na Podlasiu, przywieziony przez Mikołaja Sapiehę, właściciela Kodnia. Znajdujący\nsię w ołtarzu głównym bazyliki świętej Anny obraz przyciąga rzesze wiernych.",
+        "Stan zachowania": "Dobry"
+      }
     },
     {
       "id": "MPŁW_E_1085",
@@ -928,7 +988,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 280000,
       "lowPolyVertices": 139995,
-      "inventoryCardUrl": "karta-MPLW_E_1085.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1085",
+        "Przedmiot": "Rzeźba „Chrystus frasobliwy”",
+        "Materiał i technika": "Drewno malowane, technika wiórowa, zwykła.",
+        "Numer inwentarzowy": "E/1085",
+        "Wymiary": "Wysokość 38 cm\nWysokość kuli 11 cm",
+        "Czas powstania": "ok. 1985",
+        "Opis przedmiotu": "Rzeźba wykonana z drewna techniką wiórową zwykłą; polichromowana farbami\nplakatowymi.\nPrzedstawia siedzącego na żółtej kuli Chrystusa, w jaskrawo- zielonej szacie, przepasanej\nczarnym sznurem. Włosy długie koloru żółtego. Dłonie i wydłużona twarz różowa. Oczy\nduże, nos szczupły, długi. Czarne wąsy i szpiczasta broda wykonana pionowymi nacięciami.\nOczy duże, z niebieskimi tęczówkami. Na głowie duża, czarna korona cierniowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1189",
@@ -1062,7 +1132,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 250000,
       "lowPolyVertices": 125000,
-      "inventoryCardUrl": "karta-MPLW_E_1189.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1189",
+        "Przedmiot": "Rzeźba „Chrystus stojący”",
+        "Materiał i technika": "Drewno lipowe, technika wiórowa zwykła",
+        "Numer inwentarzowy": "E/1189",
+        "Wymiary": "Wysokość rzeźby 39 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba wykonana z drewna lipowego, techniką wiórową zwykłą, polichromowana bejcą.\nPrzedstawia postać stojącego Chrystusa. Ręce opuszczone do dołu. Tors nagi. Od pasa\nprzywiązana luźna, opadająca, czerwona tkanina (szata). Twarz plaska, pociągła (7 cm) usta\nmałe, oczy wąskie. Długie włosy opadają na ramiona. Broda i wąsy, podobnie jak włosy\nczarno- szare, wykonane długimi, pionowymi nacięciami.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1193",
@@ -1189,7 +1269,17 @@
           "caption": "Kontrola domknięcia podstawy (Z = 0) płaską ścianką z proceduralną teksturą słojów drewna."
         }
       ],
-      "inventoryCardUrl": "karta-MPLW_E_1193.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1193",
+        "Przedmiot": "Rzeźba „Starzec z garnkiem”",
+        "Materiał i technika": "Drewno lipowe, technika wiórowa zwykła.",
+        "Numer inwentarzowy": "E/1193",
+        "Wymiary": "Wysokość 27 cm\nWysokość podstawy 5 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba wykonana z drewna lipowego, techniką wiórową zwykłą i geometryczną;\nbejcowana.\nPrzedstawia pochyloną postać staruszka. Ubrany jest on w spodnie koloru szaro-\nbrązowego, brązową koszule i szaro- niebieską kamizele i czapę. Obie ręce zgięte w\nłokciach, lewa wsparta na kiju (wysokość 8 cm), prawa trzyma dzban z uchem. Twarz\npociągła, z długim, płaskim nosem, oczy i usta wąskie; długa broda i wąsy. Na czole liczne\nzmarszczki.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1194",
@@ -1323,7 +1413,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 240000,
       "lowPolyVertices": 120003,
-      "inventoryCardUrl": "karta-MPLW_E_1194.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1194",
+        "Przedmiot": "Rzeźba „Niewierny Tomasz”",
+        "Materiał i technika": "Rzeźba 2- postaciowa.\nDrewno lipowe, polichromowane;\nTechnika wiórowa, miejscami gładzona.",
+        "Numer inwentarzowy": "E/1194",
+        "Wymiary": "Wysokość całkowita 30 cm\nWysokość klęczącego Tomasza 14 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba to kompozycja, grupa figuralna 2- postaciowa. Wykonana została z 1 klocka drewna\nlipowego, polichromowana. Chrystus z nagim torsem ubrany jest w ciemnoczerwoną,\ndługą szatę (typowa polichromia szat Chrystusa w rzeźbach Śledzia- czerwień ma\nsymbolizować krew, męczeńską śmierć). Tomasz ma szatę brązową. Twarze obu postaci są\npoważne, wyrażają ból; z ciemnobrązowym zarostem (włosy, wąsy, broda). Brwi i oczy\npodkreślone czarną farbą.\nNa podstawie napis: R. Śledź „Niewierny Tomasz” 1994",
+        "Stan zachowania": "Dobry z wyjątkiem pęknięć podstawy (wbite 2 kliny) i dołu szaty Chrystusa."
+      }
     },
     {
       "id": "MPŁW_E_1195",
@@ -1450,7 +1550,17 @@
           "caption": "Kontrola domknięcia podstawy (Z = 0) płaską ścianką z proceduralną teksturą słojów drewna."
         }
       ],
-      "inventoryCardUrl": "karta-MPLW_E_1195.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1195",
+        "Przedmiot": "Rzeźba ewangeliści",
+        "Materiał i technika": "Drewno lipowe, technika wiórowa, polichromowana.\nRzeźba 4- postaciowa",
+        "Numer inwentarzowy": "E/1195",
+        "Wymiary": "Wysokość całkowita 31 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Jest to grupa figuralna czteropostaciowa. Wykonana z jednego klocka drewna, wraz z\npodstawą twarzy całość; polichromowana. Przedstawia 4 mężczyzn, złączonych ze sobą\nplecami, z pochylonymi głowami. W opuszczonych rękach trzymają białe, rozłożone księgi.\nUbrani są w czerwone i brązowe, długie szaty; bose stopy wystają spod ubrania. Rzeźba\nzawiera duży ładunek emocjonalny. Twarze postaci wyrażają smutek, zamyślenie. Mają\nwydłużony kształt, spiczasty podbródek, wystające kości policzkowe, długi, wąski nos.\nZarost- włosy, wąsy i broda w kolorze brązu. Na podstawie podpis: „Ewangeliści” R. Śledź\n1995",
+        "Stan zachowania": "dobry"
+      }
     },
     {
       "id": "MPŁW_E_1196",
@@ -1584,7 +1694,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 230000,
       "lowPolyVertices": 115002,
-      "inventoryCardUrl": "karta-MPLW_E_1196.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1196",
+        "Przedmiot": "Rzeźba „Chrystus i dzieci”",
+        "Materiał i technika": "Drewno lipowe, polichromowane, technika wiórowa, zwykła. Rzeźba 7- postaciowa.",
+        "Numer inwentarzowy": "E/1196",
+        "Wymiary": "Wysokość całkowita 27 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba wykonana z 1 klocka drewna lipowego, polichromowana. Przedstawia siedzącego\nChrystusa, który trzyma na kolanach dwójkę dzieci w białych ubraniach. Pozostała 4 dzieci\nprzytula się do jego kolan (3 jest w brązowych, 1 w białym ubraniu). Twarze dzieci są\nokrągłe, z czerwonymi oczami w kształcie kropek i brwiami czarnymi, łukowatymi\nkreskami. Włosy krótkie, brązowe. Inny charakter ma twarz Chrystusa. Jest wydłużona,\nwyraźna, smutek i powaga. Długie ciemnobrązowe włosy spływają na ramiona. Na twarzy\nwidoczny długi, wąski nos, spiczasty podbródek z ciemną brodą. Szata ciemnoczerwona\n(wg. Śledzia kolor ten ma wyrażać męczeńską śmierć, krew.\nNa podstawie napis „Chrystus i dzieci” R. Śledź 1995r.",
+        "Stan zachowania": "dobry"
+      }
     },
     {
       "id": "MPŁW_E_1197",
@@ -1711,7 +1831,17 @@
           "caption": "Kontrola domknięcia podstawy (Z = 0) płaską ścianką z proceduralną teksturą słojów drewna."
         }
       ],
-      "inventoryCardUrl": "karta-MPLW_E_1197.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1197",
+        "Przedmiot": "Rzeźba „Mojżesz”",
+        "Materiał i technika": "Drewno lipowe, technika wiórowa, polichromowana, 1- postaciowa.",
+        "Numer inwentarzowy": "E/1197",
+        "Wymiary": "Wysokość całkowita 23 cm\nWysokość Mojżesza 19 cm\nDługość tablicy 11,5 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba wykonana z jednego klocka drewna lipowego; polichromowana. Przedstawia\nklęczącego Mojżesza, trzymającego w obu rękach, podniesioną ku górze tablice z 10\nprzekazaniami (kolor surowego drewna). Postać odziana w długą, brązową szatę. Twarz\nsmutna, z jasnobrązowym zarostem (włosy, wąsy, broda), wąskim nosem i podkreślonymi\nczarną farbą brwiami i okrągłymi oczami. Na tablicy wyrzeźbionych 10 liczb rzymskich (od\nI-X).\nNa podstawie napis, wykonany czarnym tuszem : „Mojżesz” R. Śledź 1994",
+        "Stan zachowania": "dobry"
+      }
     },
     {
       "id": "MPŁW_E_1198",
@@ -1845,7 +1975,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 269999,
       "lowPolyVertices": 134996,
-      "inventoryCardUrl": "karta-MPLW_E_1198.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1198",
+        "Przedmiot": "Rzeźba „Chrystus i łotry”",
+        "Materiał i technika": "Rzeźba 3- postaciowa, duża podstawa. Drewno lipowe, surowe, technika wiórowa,\nzwykła.",
+        "Numer inwentarzowy": "E/1198",
+        "Wymiary": "Wysokość całkowita 31 cm\nSzerokość przodu podstawy 25 cm",
+        "Czas powstania": "ok. 1995 rok",
+        "Opis przedmiotu": "Rzeźba wykonana z 1 klocka drewna lipowego, niepolichromowana, z wyjątkiem zarostu\ntwarzy. Chrystus i dwie postacie boczne. Przedstawia się ukrzyżowanego Chrystusa oraz\nłotrów , którzy byli ukrzyżowane razem z nim. 3 postacie (Chrystusa i z prawej strony\nmężczyzny spuszczona, z lewej strony podniesiona, oczy patrzące ku górze) wychodzą ze\nwspólnej podstawy, stopy stykają się ze sobą. Twarze z ciemnobrązowym zarostem mają\ndługie nosy, brwi i oczy podkreślone czarną farbą.\nCharakterystyczna duża podstawa, stanowiąca całość z rzeźbą, posiada napis, wykonany\nczarnym tuszem: „Chrystus i łotry” R. Śledź 1995",
+        "Stan zachowania": "Dobry, w środkowej części podstawy i nogach Chrystusa, pęknięcia drewna."
+      }
     },
     {
       "id": "MPŁW_E_1211",
@@ -1979,7 +2119,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 220000,
       "lowPolyVertices": 109989,
-      "inventoryCardUrl": "karta-MPLW_E_1211.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1211",
+        "Przedmiot": "Rzeźba „Chrystus na krzyżu”",
+        "Materiał i technika": "Drewno lipowe, polichromowane; technika wiórowa gładzona.",
+        "Numer inwentarzowy": "E/1211",
+        "Wymiary": "Wysokość całkowita 30 cm\nWysokość podstawy 3,5 cm\nWysokość Chrystusa 15, 5 cm\nSzerokość krzyża 10,5 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba „Chrystus na krzyżu” wykonana jest z drewna lipowego, polichromowana farbami\nwodnymi. Przedstawia ukrzyżowanego Chrystusa znajdującego się w otoczeniu dwóch\naniołków. Krzyż jest bogato zdobiony ukośnymi nacięciami niebieskimi, poziomymi oraz\npionowymi liniami czarnymi, czerwoną kulą, żółtymi promieniami z czerwonymi środkami,\nkolorowymi roślinami. W dolnej części dekoracji, nad różowymi kwiatkami widoczne są 2\naniołki (po jednym z każdej strony krzyża). Są to tylko ich twarze otoczone niebieskimi\nskrzydełkami. Twarze zróżnicowane, z lewej strony- biała z czarnymi włosami, z prawej-\nróżowa z żółtymi włosami. Chrystus, centralna postać rzeźby pomalowany jest białą farbą.\nPalce nóg i rak oraz zebra- to czarne, krótkie nacięcia. Twarz ma wydłużony kształt, czarne\nwąsy, brodę, długie falujące włosy. Na głowie nałożona czerwona korona cierniowa.\nPerizonium jest w kolorze ciemnoróżowym.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1213",
@@ -2113,7 +2263,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
       "lowPolyVertices": 105066,
-      "inventoryCardUrl": "karta-MPLW_E_1213.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1213",
+        "Przedmiot": "Rzeźba „Dziewczyna z warkoczem”",
+        "Materiał i technika": "Drewno lipowe, polichromowane, technika wiórowa, gładzona.",
+        "Numer inwentarzowy": "E/1213",
+        "Wymiary": "Wysokość całości 25,5 cm\nWysokość podstawy 4 cm\nWysokość postaci 16,5 cm\nWysokość kwiatka 21,5 cm",
+        "Czas powstania": "ok.",
+        "Opis przedmiotu": "Rzeźba dziewczyna- to kompozycja wykonana z drewna lipowego, polichromowana\nfarbami wodnymi. Składa się z walcowatej podstawy, stojącej postaci dziewczyny i dużej\nkwitnącej rośliny. Podstawa ozdobiona jest niebieską linią, w przedniej części znajduje się\nmonogram artysty i rok wykonania 97.\nDziewczyna ma piękne żółte włosy splecione w warkocz, luźno opadający na uda, spięty\nkwitkiem. Nogi, dłonie i twarz pomalowane są białą farbą olejną(?). Oczy niebieskie, duże z\nczarnymi źrenicami i brwiami, nos prosty, usta małe, czerwone. Strój to: krótka, granatowa\nspódnica i czerwona bluzka z długimi rękawami.\nRoślina ma długą, mocną, zieloną łodygę. U podstawy znajdują się 2 zielono- niebieskie\nliście, wyżej 4 kwiaty (niebieski, zolty,2 różowe). W środkowej części łodygi, nad niebieskim\nkwiatem siedzi różowy ptaszek, z wyraźnie zaznaczonym czerwonym dziobem, czarnym\nokiem i żółtymi liniami (skrzydełkami).",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1271",
@@ -2247,7 +2407,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 260000,
       "lowPolyVertices": 130001,
-      "inventoryCardUrl": "karta-MPLW_E_1271.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1271",
+        "Przedmiot": "Rzeźba „Archanioł Gabriel”",
+        "Materiał i technika": "Polichromowana. Drewno lipowe. Farba- akryl wodny, farba jest zabezpieczona pastą z\npszczelego wosku.",
+        "Numer inwentarzowy": "E/1271",
+        "Wymiary": "Wysokość 44 cm\nDługość skrzydeł 32 cm\nRozpiętość skrzydeł 19 cm\nSzerokość podstawy 18 cm",
+        "Czas powstania": "ok. 10.08.2002\nWykonał Roman Mazurek\nKol. Hańsk 12",
+        "Opis przedmiotu": "Przedstawienie Archanioła Gabriela- młodzieńca z liliami w dłoni. Rzeźba pojedyncza,\nwysoka, masywna, wysokość 44 cm. Posiada duże, białe skrzydła, długości 32 cm- główny\natrybut anielski. Owalna głowa pośrodku skrzydeł włosy długie falujące, żółte ze złota\nprzepaską (szerokość 0,5 cm). Twarz z wyraźnie zaznaczonymi brwiami, wąskimi oczami i\npłaskim nosem. Wierzchnie ubranie to błękitna suknia z długimi rękawami „do samej\nziemi”, ze złotymi ozdobami (wykończenie dekoltu pod szyją i pasek szerokości 0,5 cm).\nRęce opuszczone, zgięte w łokciach. Dłonie w naturalnym kolorze drewna, z wyraźnie\nwyrzeźbionymi palcami. W prawej ręce Gabriel trzyma białe lilie z zielonymi łodyżkami i\nliśćmi. Od dołu (3,5cm) pas drewna niemalowany, stanowiący postawę rzeźby (kształt\nnieregularnego czworoboku).\nŚw. Gabriel to anioł narodzin, wschodu i jutrzenki. Jest patronem pracowników radia,\ntelewizji i telefonii.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1272",
@@ -2381,7 +2551,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 259999,
       "lowPolyVertices": 129996,
-      "inventoryCardUrl": "karta-MPLW_E_1272.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1272",
+        "Przedmiot": "Rzeźba „Archanioł Rafał z Tobiaszem”",
+        "Materiał i technika": "Polichromowana, drewno lipowe, farba- akryl wodny.\nFarba jest zabezpieczona pastą z pszczelego wosku.",
+        "Numer inwentarzowy": "E/1272",
+        "Wymiary": "Wysokość 45 cm\nRozpiętość skrzydeł 26 cm\nDługość laski 25 cm\nDługość ryby 7 cm",
+        "Czas powstania": "ok. 10.08.2002",
+        "Opis przedmiotu": "Rzeźba przedstawiająca Archanioła Rafała, który jest patronem chorych, podróżnych i\npracowników służby zdrowia. Przedstawiany jest w sztuce z laską podróżną, z rybą, w\ntowarzystwie młodego Tobiasza. Rzeźba masywna, dwu postaciowa, wysokości 45 cm (ze\nskrzydłami). Postacie tworzą całość z podstawą (1 kawałek drewna lipowego,\npolichromowany, z tylu plaska powierzchnia cala białą, z przodu sam dół szerokości 3,5- 6\ncm niemalowany.\nBiały Archanioł posiada duże skrzydła o długości 33 cm i rozpiętości 26 cm; z licznymi\nnacięciami mającymi przypominać pióra. Twarz pociągła, plaska z wyraźnie podkreślonymi\nczarną farbą brwiami i konturami oczu, nos długi plaski. Włosy żółte (złote), z\nprzedziałkiem pośrodku, opadają na ramiona. Wierzchnia szata biała, z długimi rękawami.\nPod szyją wykończona żółtym paskiem (0,5cm); w pasie złota przepaska (szerokości 1,2\ncm). w prawej ręce Rafał trzyma czarną laskę długości 25 cm, lewa ręka spoczywa na\ngłowie Tobiasza. Chłopiec ma czarne włosy do ramion, bordową szatę. W lewej ręce\ntrzyma srebrną rybę, długości 7 cm.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1482",
@@ -2515,7 +2695,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
       "lowPolyVertices": 104998,
-      "inventoryCardUrl": "karta-MPLW_E_1482.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1482",
+        "Przedmiot": "Rzeźba drewniana „zalotnica unosząca spódnice”",
+        "Materiał i technika": "Drewno bejcowane, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1482",
+        "Wymiary": "Wys. 30 cm z podstawą",
+        "Czas powstania": "ok. 23.12.1988",
+        "Opis przedmiotu": "Postać pochylonej starej baby, pokazującej pośladki i język. Wysokość 30 cm z podstawą.\nwykonana z drewna lipowego, bejcowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_1483",
@@ -2649,7 +2839,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 250000,
       "lowPolyVertices": 124998,
-      "inventoryCardUrl": "karta-MPL_W_E_1483.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1483",
+        "Przedmiot": "Rzeźba drewniana „chłopka unosząca spódnice”",
+        "Materiał i technika": "Drewno bejcowana, polichromowana, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1483",
+        "Wymiary": "Wys. 30 cm z podstawą",
+        "Czas powstania": "ok. 2001",
+        "Opis przedmiotu": "Postać pochylonej starej baby, pokazującej pośladki i język, w pozycji z lewą ręka na\npośladku. Wysokość 30 cm z podstawą. wykonana z drewna, bejcowana, polichromowana\nz żółtą chustką. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_1484",
@@ -2783,7 +2983,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
       "lowPolyVertices": 105002,
-      "inventoryCardUrl": "karta-MPL_W_E_1484.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1484",
+        "Przedmiot": "Rzeźba drewniana „chłopka z dzieckiem i kaczką”",
+        "Materiał i technika": "Drewno niepolichromowana, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1484",
+        "Wymiary": "Wys. 30 cm z podstawą",
+        "Czas powstania": "ok. 1988",
+        "Opis przedmiotu": "Postać matki z dzieckiem, lewa ręka na głowie dziecka, z prawej strony kaczka. Wysokość\n30 cm z podstawą. wykonana z drewna lipowego, niepolichromowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1485",
@@ -2917,7 +3127,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 230000,
       "lowPolyVertices": 114998,
-      "inventoryCardUrl": "karta-MPLW_E_1485.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1485",
+        "Przedmiot": "Rzeźba drewniana „czarownica”",
+        "Materiał i technika": "Drewno niepolichromowana, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1485",
+        "Wymiary": "Wys. 31 cm z podstawą",
+        "Czas powstania": "ok. 1989",
+        "Opis przedmiotu": "Postać starej czarownicy na miotle. Wysokość 31 cm z podstawą. wykonana z drewna\nlipowego, niepolichromowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_1486",
@@ -3051,7 +3271,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 229999,
       "lowPolyVertices": 115002,
-      "inventoryCardUrl": "karta-MPL_W_E_1486.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1486",
+        "Przedmiot": "Rzeźba drewniana „mężczyzna z dzieckiem”",
+        "Materiał i technika": "Drewno niepolichromowana, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1486",
+        "Wymiary": "Wys. 34 cm z podstawą",
+        "Czas powstania": "ok. 1986",
+        "Opis przedmiotu": "Postać starego ojca z dzieckiem, dziecko trzyma książkę. Wysokość 34 cm z podstawą.\nwykonana z drewna lipowego, niepolichromowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_1488",
@@ -3185,7 +3415,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 210000,
       "lowPolyVertices": 105002,
-      "inventoryCardUrl": "karta-MPL_W_E_1488.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1488",
+        "Przedmiot": "Rzeźba drewniana „siedzący chłop – randka w ciemno”",
+        "Materiał i technika": "Drewno bejcowane, technika wiórowa, drewno lipowe",
+        "Numer inwentarzowy": "E/1488",
+        "Wymiary": "Wys. 29 cm z podstawą",
+        "Czas powstania": "ok. 1995",
+        "Opis przedmiotu": "Postać siedzącego zamyślonego dziadka, trzymającego ręce na kolanach . Wysokość 29 cm\nz podstawą. wykonana z drewna lipowego, bejcowana niepolichromowana. Technika\nwiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1489",
@@ -3319,7 +3559,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 239999,
       "lowPolyVertices": 120000,
-      "inventoryCardUrl": "karta-MPLW_E_1489.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1489",
+        "Przedmiot": "Rzeźba drewniana „chłopka w żółtej chuście z kijem i koszem”",
+        "Materiał i technika": "Drewno bejcowane, polichromowane, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1489",
+        "Wymiary": "Wys. 48 cm z podstawą",
+        "Czas powstania": "ok. 2002",
+        "Opis przedmiotu": "Postać starej kobiety z koszykiem pod prawym łokciem i kijem w lewym ręku, z długą\nspódnicą oraz żółtą chustką. Wysokość 48 cm z podstawą. wykonana z drewna lipowego ,\nbejcowana, polichromowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1491",
@@ -3453,7 +3703,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 269999,
       "lowPolyVertices": 135000,
-      "inventoryCardUrl": "karta-MPLW_E_1491.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1491",
+        "Przedmiot": "Rzeźba drewniana „chłopka z kosturem i grabiami”",
+        "Materiał i technika": "Drewno polichromowane, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1491",
+        "Wymiary": "Wys. 34 cm z podstawą",
+        "Czas powstania": "ok. 2006",
+        "Opis przedmiotu": "Postać starej kobiety z kijem, z długą spódnicą , niebieskim kaftanem oraz zieloną chustką.\nWysokość 34 cm z podstawą. wykonana z drewna lipowego, polichromowana. Technika\nwiórowa.",
+        "Stan zachowania": "Bardzo dobry, zgubione grabie"
+      }
     },
     {
       "id": "MPŁ_W_E_1492",
@@ -3587,7 +3847,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 219999,
       "lowPolyVertices": 110000,
-      "inventoryCardUrl": "karta-MPL_W_E_1492.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1492",
+        "Przedmiot": "Rzeźba drewniana „chłopka oparta o kij- randka w ciemno”",
+        "Materiał i technika": "Drewno bejcowane, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1492",
+        "Wymiary": "Wys. 27 cm z podstawą",
+        "Czas powstania": "ok. 1995",
+        "Opis przedmiotu": "Postać starej kobiety z kijem w pozycji siedzącej, z ciemną spódnicą. Wysokość 27 cm z\npodstawą. wykonana z drewna lipowego, bejcowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1496",
@@ -3721,7 +3991,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 209999,
       "lowPolyVertices": 104996,
-      "inventoryCardUrl": "karta-MPLW_E_1496.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1496",
+        "Przedmiot": "Rzeźba drewniana „wiejska zalotnica”",
+        "Materiał i technika": "Drewno niepolichromowane, technika wiórowa",
+        "Numer inwentarzowy": "E/1496",
+        "Wymiary": "Wys. 33 cm z podstawą",
+        "Czas powstania": "ok. 1998",
+        "Opis przedmiotu": "Postać tancerki. Prawa ręka trzyma plisowaną spódnicę, lewą oparta na biodrze. Długa\nspódnica, jasny fartuch, zielona chusta. Wysokość 33 cm z podstawą. wykonana z drewna,\nniepolichromowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁ_W_E_1510",
@@ -3855,7 +4135,17 @@
       "plySizeMb": 7.87,
       "lowPolyTriangles": 220000,
       "lowPolyVertices": 110001,
-      "inventoryCardUrl": "karta-MPL_W_E_1510.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "MPŁ-W-E-1510",
+        "Przedmiot": "Rzeźba drewniana „chłop z workiem na plecach”",
+        "Materiał i technika": "Drewno bejcowane, technika wiórowa. Drewno lipowe",
+        "Numer inwentarzowy": "E/1510",
+        "Wymiary": "Wys. 30 cm z podstawą",
+        "Czas powstania": "ok. 1998",
+        "Opis przedmiotu": "Postać schylonego chłopa niosącego worek na plecach, wysokie buty, spodnie, jasna\nmarynarka, oraz kaszkiet jasnego koloru . Wysokość 30cm z podstawą. wykonana z drewna\nlipowego, bejcowana. Technika wiórowa.",
+        "Stan zachowania": "Bardzo dobry"
+      }
     },
     {
       "id": "MPŁW_E_1582",
@@ -4108,7 +4398,17 @@
           "caption": "Kontrola otwartego spodu podstawy (Z = 0) bez sztucznego zaślepiania."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_82.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/82",
+        "Przedmiot": "Balsaminka. autor M. Charłap",
+        "Materiał i technika": "Srebrna; grawerowanym",
+        "Numer inwentarzowy": "H/III/82",
+        "Wymiary": "Wymiary: wys. 23,5 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka. autor M. Charłap Wymiary: wys. 23,5 cm. Srebrna. Z XIX w. stopa okrągła,\npłytko profilowana z pasem ornamentu. Trzon tralkowy. Pojemnik owalny, przewężony z\ndrzwiczkami, ozdobiony na płaszczu grawerowanym ornamentem nici roślinnej. Na\npojemniku latarnia z dzwoneczkiem, zwieńczona czterema orłami. U dołu pojemnika trzy\ndzwoneczki. Na latarni piramidalna iglica z grawerowanym motywem geometrycznym,\nzwieńczona kulką i chorągiewką.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_84",
@@ -4235,7 +4535,17 @@
           "caption": "Kontrola otwartego spodu podstawy (Z = 0) bez sztucznego zaślepiania."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_84.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/84",
+        "Przedmiot": "Balsaminka. 1890-1900. Autor Szaekman",
+        "Materiał i technika": "Srebrna; tłoczonym; grawerowanym",
+        "Numer inwentarzowy": "H/III/84",
+        "Wymiary": "Wymiary: wys. 26 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka. 1890-1900. Autor Szaekman. Wymiary: wys. 26 cm. Srebrna. Z XIX w. Stopa\nokrągła, dzwonowata, na trzech nóżkach z tłoczonym ornamentem liści i winnego grona.\nTrzon tralkowy. Pojemnik owalny, przewężony z drzwiczkami ozdobiony na płaszczu\ngrawerowanym ornamentem geometrycznym, przy krawędzi dolnej brak 4 dzwoneczków.\nNa pojemniku latarnia z dzwoneczkiem, zwieńczona na rogach czterema orłami. Na latarni\npiramidalna iglica z gładką kulą, zwieńczona chorągiewką.",
+        "Stan zachowania": "Pojemnik owalny, przewężony z drzwiczkami ozdobiony na płaszczu grawerowanym\nornamentem geometrycznym, przy krawędzi dolnej brak 4 dzwoneczków"
+      }
     },
     {
       "id": "H_III_86",
@@ -4362,7 +4672,17 @@
           "caption": "Kontrola otwartego spodu podstawy (Z = 0) i oczyszczonych nóżek bez śladów stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_86.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/86",
+        "Przedmiot": "Świecznik chanukowy. 1850-1900. Autor Schott",
+        "Materiał i technika": "—",
+        "Numer inwentarzowy": "H/III/86",
+        "Wymiary": "Wymiary: wys. 36,5 cm, szer. podst",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Świecznik chanukowy. 1850-1900. Autor Schott. Wymiary: wys. 36,5 cm, szer. podst. Ok.\n24 cm. Pochodzi z XIX w.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_92",
@@ -4489,7 +4809,17 @@
           "caption": "Kontrola otwartego spodu podstawy (Z = 0 mm) i wyrównanego rantu bez śladów stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_92.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/92",
+        "Przedmiot": "Balsaminka wieżyczkowa",
+        "Materiał i technika": "Wykonana z białego metalu",
+        "Numer inwentarzowy": "H/III/92",
+        "Wymiary": "Wymiary: wys. 22 cm",
+        "Czas powstania": "—",
+        "Opis przedmiotu": "Balsaminka wieżyczkowa. Wymiary: wys. 22 cm. Wykonana z białego metalu. Stopa\nokrągła, trzon tralkowy, puszka prostopadłościanu z drzwiczkami w kształcie tablicy\nMojżesza. Przy dolnych narożnikach puszki 4 dzwoneczki, przy górnych narożnikach 4\nchorągiewki. Boczne powierzchnie puszki zdobione wicią roślinną i winnymi gronami,\npuncowane na matrycy. Puszka zwieńczona; przewężonym u podstaw stokiem,\nzakończonym gładką kulką na której iglica z chorągiewką. Na stopie od spodu punca MET.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_96",
@@ -4616,7 +4946,17 @@
           "caption": "Kontrola otwartego spodu podstawy (Z = 0 mm) i wyrównanego rantu bez śladów stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_96.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/96",
+        "Przedmiot": "Balsaminka",
+        "Materiał i technika": "—",
+        "Numer inwentarzowy": "H/III/96",
+        "Wymiary": "Wymiary: wys.26 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka. Wymiary: wys.26 cm. Z XIX w. Wieżyczkowa, wsparta na kolistej, kopulasto –\nlejkowatej stopie, ozdobionej w trzech miejscach półplastyczną dekoracją w formie liści z\nwinnym gronem (pierwotnie wychodziły one poza krawędź stopy tworząc trzy nóżki).\nTrzon tralkowy ze spłaszczonym nodusem. Pojemniczek z drzwiczkami cylindrycznymi,\nzwężony pośrodku zdobiony punktowaną wicią roślinną od dołu obwiedziony półwałkiem z\nreliefowym wzorem. Pod nim zawieszone cztery dzwoneczki. Górna część pojemniczka\nobwiedziona gładkim półwałkiem. Całość zwieńczona arkadową dzwonniczką z\nplastycznymi orłami w górnych rogach (jednego brak), nakrytą ostrosłupowym daszkiem\nzwieńczonym kulką i iglicą (brak chorągiewki).\nSygnowana na stopie i drzwiczkach pojemniczka:\n1) W prostokącie monogram M.CH. pisany cyrylicą.\n2) W owalu głowa kobiety w kokoszniku i liczbą 84, za głową litery AP (stopa).",
+        "Stan zachowania": "Całość zwieńczona arkadową dzwonniczką z plastycznymi orłami w górnych rogach\n(jednego brak), nakrytą ostrosłupowym daszkiem zwieńczonym kulką i iglicą (brak\nchorągiewki)"
+      }
     },
     {
       "id": "H_III_130",
@@ -4743,7 +5083,17 @@
           "caption": "Kontrola otwartego spodu podstawy (Z = 0 mm) i 4 kulistych nóżek bez śladów stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_130.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/130",
+        "Przedmiot": "Balsaminka",
+        "Materiał i technika": "—",
+        "Numer inwentarzowy": "H/III/130",
+        "Wymiary": "Wymiary: wys.28,5 cm",
+        "Czas powstania": "1889",
+        "Opis przedmiotu": "Balsaminka. Wymiary: wys.28,5 cm. Z 1889 r. Wilno. Wieżyczkowa, wsparta na podstawie\nw postaci kwadratowej ramki z czterema półkolistymi nóżkami. Wymiary 6,2 x 6,2 cm.\nTrzon ze stylizowanych listków spiętych pośrodku. Pojemniczek sześcienny z drzwiczkami o\nwymiarach 4 x 4 cm. Na nim mniejszy sześcian nakryty ostrosłupowym daszkiem\nzwieńczonym kulką z iglicą i chorągiewką.\nPoniżej drzwiczek pojemniczka sygnowany:\n1) W prostokącie znak wytwórni CH.KAC WILNA.\n2) W prostokącie cecha probierni K 3 i data 1889.\n3) W prostokącie znak próby 84.\n4) W prostokącie znak Pogoni.\n5) W owalu głowa kobiety – z lewej strony cyfra 2, z prawej litera V.\n6) Nieokreślona i mało czytelna tarcza herbowa.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_00",
@@ -4870,7 +5220,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_00.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "Numer inwentarzowy niepodany",
+        "Przedmiot": "Świecznik chanukowy",
+        "Materiał i technika": "Mosiężny; pozłacany",
+        "Numer inwentarzowy": "Nie nadany nr 16",
+        "Wymiary": "Wymiary: wys. 25,3 cm, szer. 22 cm",
+        "Czas powstania": "—",
+        "Opis przedmiotu": "Świecznik chanukowy. Wymiary: wys. 25,3 cm, szer. 22 cm. Świecznik na 9 otworów. Z\ngwiazdą Dawida na wierzchołku. Mosiężny, pozłacany.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_15",
@@ -4997,7 +5357,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_15.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/15",
+        "Przedmiot": "Chanukija duża. XIX w",
+        "Materiał i technika": "Plater",
+        "Numer inwentarzowy": "H/III/15",
+        "Wymiary": "Wymiary: wys. 23 cm, szer. u podst. 24 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Chanukija duża. XIX w. Wymiary: wys. 23 cm, szer. u podst. 24 cm. Plater.\nSygnowana:\n1) Punca firmy i określenie materiału: ‘’Fraget (N) Plaque,\n2) nr fabryczny – 1945,\n3) Znak firmy.\nPochodzi z warsztatu znanej warszawskiej firmy złotniczej Frageta, należy do rzadkości,\ngdyż firma ta nie specjalizowała się w wyrobach żydowskich.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_17",
@@ -5124,7 +5494,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_17.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/17",
+        "Przedmiot": "Świecznik chanukowy (chanukija)",
+        "Materiał i technika": "Mosiądz, pozłacany.",
+        "Numer inwentarzowy": "H/III/17",
+        "Wymiary": "Wysokość: 25,3 cm; szerokość: 22 cm.",
+        "Czas powstania": "—",
+        "Opis przedmiotu": "Metalowy świecznik chanukowy z kolistą podstawą i profilowanym trzonem. Górna część\nma ażurową, łukową kompozycję i dziewięć miejsc na światła; w zwieńczeniu znajduje się\nmotyw Gwiazdy Dawida.",
+        "Stan zachowania": "Miejscowe ściemnienia i przebarwienia."
+      }
     },
     {
       "id": "H_III_23",
@@ -5251,7 +5631,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_23.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/23",
+        "Przedmiot": "Balsaminka. 1888 r. autor M. Charłap",
+        "Materiał i technika": "Srebro",
+        "Numer inwentarzowy": "H/III/23",
+        "Wymiary": "Wymiary: wys. 24,5 cm",
+        "Czas powstania": "1921",
+        "Opis przedmiotu": "Balsaminka. 1888 r. autor M. Charłap. Wymiary: wys. 24,5 cm. Srebro, pr. 84.\nSygnowana:\n1) Monogram złotą cyrylicą MX (M. Charpał),\n2) Punca probierni warszawskiej z inicjałami probierza ‘’OC”, rokiem ‘’1888”, próbą ‘’84”,\norłem carskim,\n3) Puna polska lombardowa z 1921 r.\n4) Polska punca państwowa z okresu międzywojennego.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_26",
@@ -5378,7 +5768,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_26.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/26",
+        "Przedmiot": "Chanukija duża. Pochodzi z warsztatu znanej warszawskiej firmy złotniczej Frageta",
+        "Materiał i technika": "Mosiądz; srebrzony",
+        "Numer inwentarzowy": "H/III/26",
+        "Wymiary": "Wymiary: wys. 29 cm, szer. u podst. 24 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Chanukija duża. Pochodzi z warsztatu znanej warszawskiej firmy złotniczej Frageta\nWymiary: wys. 29 cm, szer. u podst. 24 cm. Mosiądz srebrzony. Pochodzi z XIX w. .\nSygnowana:\n1) Punca firmy i określenie materiału: ‘’Fraget (N) Plaque”,\n2) Znak fabryczny – 1946, znak firmy, orzeł carski.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_31",
@@ -5505,7 +5905,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_31.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/31",
+        "Przedmiot": "Rimonim. XIX w. Austria",
+        "Materiał i technika": "ażurowe",
+        "Numer inwentarzowy": "H/III/31",
+        "Wymiary": "Wymiary: wys. 31 cm, szer. podst. 9 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Rimonim. XIX w. Austria. Wymiary: wys. 31 cm, szer. podst. 9 cm. W formie wieżyczek,\npodstawy okrągłe, trzony wąskie, podtrzymujące ażurowe puszki, przy nich 6\ndzwoneczków, zdobione stylizowanym motywem roślinnym. Stanowiły zakończenie\ndrążków (ace chaim) na które nawija się zwój Tory. Inne nazwy: ‘’owoce granatu”.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_39",
@@ -5632,7 +6042,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_39.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/39",
+        "Przedmiot": "Balsaminka z XIX w. srebrna, pr. 84. Rosja",
+        "Materiał i technika": "srebrna",
+        "Numer inwentarzowy": "H/III/39",
+        "Wymiary": "Wymiary: wys. 16 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka z XIX w. srebrna, pr. 84. Rosja. Wymiary: wys. 16 cm.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_40",
@@ -5759,7 +6179,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_40.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/40",
+        "Przedmiot": "Balsaminka (ryba). XIX w",
+        "Materiał i technika": "srebra",
+        "Numer inwentarzowy": "H/III/40",
+        "Wymiary": "Wymiary: wys. 4,5 cm, dł. 14 cm. z XIX w",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka (ryba). XIX w. Wymiary: wys. 4,5 cm, dł. 14 cm. z XIX w. W kształcie ryby,\nwykonana ze srebra.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_44",
@@ -5886,7 +6316,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_44.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/44",
+        "Przedmiot": "Balsaminka. Austria",
+        "Materiał i technika": "—",
+        "Numer inwentarzowy": "H/III/44",
+        "Wymiary": "Wymiary: wys. 24,5 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka. Austria. Wymiary: wys. 24,5 cm. Sygn. BE, powstała w XIX w., brak\ndzwoneczków przy zwieńczeniu.",
+        "Stan zachowania": "BE, powstała w XIX w., brak dzwoneczków przy zwieńczeniu"
+      }
     },
     {
       "id": "H_III_60",
@@ -6013,7 +6453,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_60.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/60",
+        "Przedmiot": "Balsaminka z1863 r. srebrna. Austria",
+        "Materiał i technika": "srebrna; Filigranowa",
+        "Numer inwentarzowy": "H/III/60",
+        "Wymiary": "Wymiary: wys. 23,5 cm",
+        "Czas powstania": "—",
+        "Opis przedmiotu": "Balsaminka z1863 r. srebrna. Austria. Wymiary: wys. 23,5 cm. Filigranowa, brak\nchorągiewki przy zwieńczeniu i jednej przy puszce. Brak drzwiczek. Sygnowana\nmonogramem złotym E.E.Typowa dla warsztatów austro – węgierskich.",
+        "Stan zachowania": "Filigranowa, brak chorągiewki przy zwieńczeniu i jednej przy puszce; Brak drzwiczek"
+      }
     },
     {
       "id": "H_III_80",
@@ -6140,7 +6590,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_80.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/80",
+        "Przedmiot": "Balsaminka z 1886 r., srebrna, brakuje chorągiewki. autor M. Charłap",
+        "Materiał i technika": "srebrna",
+        "Numer inwentarzowy": "H/III/80",
+        "Wymiary": "Wymiary: wys. 25 cm",
+        "Czas powstania": "1886",
+        "Opis przedmiotu": "Balsaminka z 1886 r., srebrna, brakuje chorągiewki. autor M. Charłap Wymiary: wys. 25\ncm.",
+        "Stan zachowania": "Balsaminka z 1886 r., srebrna, brakuje chorągiewki. autor M"
+      }
     },
     {
       "id": "H_III_83",
@@ -6267,7 +6727,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_83.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/83",
+        "Przedmiot": "Balsaminka z 1876 r., srebrna. Autor A.Reiner",
+        "Materiał i technika": "srebrna; filigranem",
+        "Numer inwentarzowy": "H/III/83",
+        "Wymiary": "Wymiary: wys. 16,5 cm. stopa okrągła, gładka z pasem ornamentu",
+        "Czas powstania": "1876",
+        "Opis przedmiotu": "Balsaminka z 1876 r., srebrna. Autor A.Reiner. Wymiary: wys. 16,5 cm. stopa okrągła,\ngładka z pasem ornamentu. Trzon tralkowy. Pojemnik okrągły, ściany wypełnione\nfiligranem. Przez środek biegnie napis w jęz. hebrajskim. Pojemnik zwieńczony pokrywą\nokrągłą, z brzegu ozdobiona, nad nią iglica stożkowa, lekko prążkowana, gładka. Na\nwierzchołku spłaszczona delikatnie kulka, od której odchodzi chorągiewka.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_86 (menora)",
@@ -6520,7 +6990,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_87.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/87",
+        "Przedmiot": "Chanukija duża. Autor Ostrochulski K",
+        "Materiał i technika": "Srebro",
+        "Numer inwentarzowy": "H/III/87",
+        "Wymiary": "Wymiary: wys. 27,5 cm, szer. u podst. 23 cm",
+        "Czas powstania": "1883",
+        "Opis przedmiotu": "Chanukija duża. Autor Ostrochulski K. Wymiary: wys. 27,5 cm, szer. u podst. 23 cm. Srebro.\nPochodzi z 1883 r.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_91",
@@ -6637,7 +7117,17 @@
         }
       ],
       "archiveDownloadNote": "Najnowsze pliki High Poly i XYZ opisane na tej stronie są w lokalnym archiwum produkcyjnym.",
-      "inventoryCardUrl": "karta-H_III_91.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/91",
+        "Przedmiot": "Chanukija duża",
+        "Materiał i technika": "Biały metal; tłoczonymi",
+        "Numer inwentarzowy": "H/III/91",
+        "Wymiary": "Wymiary: wys. 28,4 cm, szer. u podst. 28 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Chanukija duża. Wymiary: wys. 28,4 cm, szer. u podst. 28 cm. Biały metal. Pochodzi z XIX\nw.\nPodstawa z 8 palnikami umocowanymi na listwie, na 3 nóżkach z tłoczonymi rocaille’ ami.\nPośrodku ścianki tylnej, frontalnie, paw z rozłożonym ogonem. Paw otoczony po bokach\nlwami – trzymaczami i kotarą, od góry, lambrekinem, profilowanym łukiem z kaboszonem\nna płomienistym akancie, zwieńczonym koroną. Obramienie w kilku miejscach\ndekorowane stylizowanym ornamentem małżowinowo – chrząstkowym. Po prawej stronie\nnad przełamanym łukiem dzbanuszek, po lewej szamesik. Ścianka tylna wyżarzona na\nmatrycy. Punca poniżej umocowania dzbanuszka.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_99",
@@ -6764,7 +7254,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_99.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/99",
+        "Przedmiot": "Solniczka (nie cukiernica) XIX wiek",
+        "Materiał i technika": "Srebro; złocone; złocona",
+        "Numer inwentarzowy": "H/III/99",
+        "Wymiary": "Długość 11 cm (stopka 7,3); szerokość 5,4 cm (stopka 4,6); wysokość 7,8 cm (w\nzwężeniu 6,1)",
+        "Czas powstania": "XIX wiek",
+        "Opis przedmiotu": "Solniczka (nie cukiernica) XIX wiek\nSrebro złocone wewnątrz\nCzarka łódkowata, wewnątrz złocona z pałąkowatymi, o motywach roślinnych uchwytami.\nWsparta na podstawie w kształcie dwóch połączonych w środku ryb z głowami w dole.\nStopka owalna, po brzegu zdobiona paskowaną wstęgą.\nSygnowana na stopie:\n1) Ozdobny monogram, prawd. Litery KK.\n2) Owalna punca ze znakiem próby 12.\n3) Owalna, podłużna punca z nieczytelnym napisem.\nDługość 11 cm (stopka 7,3)\nszerokość 5,4 cm (stopka 4,6)\nwysokość 7,8 cm (w zwężeniu 6,1)\nZnalezione przy rozbudowie Banku PKO BP we Włodawie.\nStan zachowania zły. Pęknięcia przy wylewie, lekko deformowana stopa, silna korozja,\nmocno porysowana.\nKonserwacja w 2000 r. Naprawa pęknięcia, usunięcie zdeformowań. Czyszczenie\nchemiczne i mechaniczne. Zabezpieczono roztworem żywicy Paraloid B-72.",
+        "Stan zachowania": "Stan zachowania zły; Pęknięcia przy wylewie, lekko deformowana stopa, silna korozja,\nmocno porysowana; Konserwacja w 2000 r; Naprawa pęknięcia, usunięcie\nzdeformowań"
+      }
     },
     {
       "id": "H_III_106",
@@ -6891,7 +7391,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_106.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/106/1 lub /2",
+        "Przedmiot": "ŚWIECZNIK XIX/XX wiek wykonany ze strebra",
+        "Materiał i technika": "srebra",
+        "Numer inwentarzowy": "H/III/106/1 lub /2",
+        "Wymiary": "Średnica stopy 13,5 cm; średnica kołnierza na zwieńczeniu 6 cm; Wys. 37,3 cm",
+        "Czas powstania": "XIX/XX wiek",
+        "Opis przedmiotu": "ŚWIECZNIK XIX/XX wiek wykonany ze strebra\nStopa kopulasta z brzegiem zdobionym ornamentami roślinnymi i kokardami. Wsparta na\ntrzech nóżkach zakończonych od góry motywem winorośli (liście i grona). Zwieńczenie\nstopy półwałek zdobiony wytłaczanym ornamentem z winorośli. Tralkowe połączenie\nstopy z trzonem przedzielone półwałkiem zdobionym stylizowanymi kwiatami. Trzon\nczworoboczny w kształcie zwężającej się ku górze kolumny. Boki zdobione tralką z\nnodusem w kształcie walca, zdobionym girlandami. Nodus zwieńczony okrągłym\nkołnierzem.\nSygnowany na spodzie:\n1) Punca prostokątna ze zniekształconymi i niewyraźnymi literami.\n2) Punca owalna z głową kobiety w kokoszniku i próbą srebra 84.\n3) Punca prostokątna ze stylizowanym koniem.\nŚrednica stopy 13,5 cm\nśrednica kołnierza na zwieńczeniu 6 cm\nWys. 37,3 cm\nZnalezione przy rozbudowie Banku PKO BP we Włodawie.\nStan zachowania bardzo zły. Pęknięcia na trzonie, zdeformowany kołnierz, trzon i nodus.\nBardzo silna korozja, liczne zarysowania.\nKonserwacja w 2000 r. Prostowanie zdeformowań, naprawa pęknięć. Czyszczenie\nchemiczne i mechaniczne. Zabezpieczono roztworem żywicy Paraloid B-72.",
+        "Stan zachowania": "Stan zachowania bardzo zły; Pęknięcia na trzonie, zdeformowany kołnierz, trzon i\nnodus; Bardzo silna korozja, liczne zarysowania; Konserwacja w 2000 r; Prostowanie\nzdeformowań, naprawa pęknięć"
+      }
     },
     {
       "id": "H_III_131",
@@ -7018,7 +7528,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_131.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/131",
+        "Przedmiot": "Balsaminka (parowóz). Rosja. XX w",
+        "Materiał i technika": "filigranem",
+        "Numer inwentarzowy": "H/III/131",
+        "Wymiary": "Wymiary: wys. 7,4 cm, szer. 3,6 cm, dł. 7,8 cm",
+        "Czas powstania": "XX w",
+        "Opis przedmiotu": "Balsaminka (parowóz). Rosja. XX w. Wymiary: wys. 7,4 cm, szer. 3,6 cm, dł. 7,8 cm.\nBalsaminka w formie plastycznej lokomotywy, zdobionej częściowo filigranem. Z tyłu\nzdejmowana pokrywa półokrągłym uchwytem. Od spodu przy tylnej osi z kołami\nprostokątna punca ze znakiem próby 84.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_138",
@@ -7145,7 +7665,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_138.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/138",
+        "Przedmiot": "Balsaminka (szkatułka). Rosja",
+        "Materiał i technika": "Srebrna",
+        "Numer inwentarzowy": "H/III/138",
+        "Wymiary": "Wymiary: wys. 3,1 cm, szer. 3,3, cm, dł. 5,2 cm",
+        "Czas powstania": "XX w",
+        "Opis przedmiotu": "Balsaminka (szkatułka). Rosja. Wymiary: wys. 3,1 cm, szer. 3,3, cm, dł. 5,2 cm. Srebrna, z XX\nw. W kształcie szkatułki na czterech okrągłych nóżkach. Wieczko uchylne z wybitymi\nliterami hebrajskimi SZ.R.I. Na spodzie wyraźnie odbita prostokątna punca ze znakiem\npróby 84.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_139",
@@ -7272,7 +7802,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_139.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/139",
+        "Przedmiot": "Balsaminka z XX w",
+        "Materiał i technika": "filigranowych",
+        "Numer inwentarzowy": "H/III/139",
+        "Wymiary": "Wymiary: wys. 17 cm. w kształcie gruszkowatego owocu 8 stylizowanych płatków na\nwysokiej ulistnionej (6 listków) łodyżce i podstawie okrągłej składającej się z 8\nstylizowanych filigranowych płatków",
+        "Czas powstania": "XX w",
+        "Opis przedmiotu": "Balsaminka z XX w. Wymiary: wys. 17 cm. w kształcie gruszkowatego owocu 8\nstylizowanych płatków na wysokiej ulistnionej (6 listków) łodyżce i podstawie okrągłej\nskładającej się z 8 stylizowanych filigranowych płatków. Na okrągłej obwódce podstawy\nwybita prostokątna punca ze znakiem próby 84. Niezbyt wyraźnie wybita jest cyfra 8.\nRosja. Pokrywka zdejmowana, okrągła z 8 stylizowanych płatków zwieńczonych kulistym\nuchwytem. Na krawędziach pokrywy i czaszy owocu powtórzone prostokątne punce ze\nznakiem próby 84.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_156",
@@ -7399,7 +7939,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_156.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/156",
+        "Przedmiot": "Korona na Torę XX w. Ozdoba w kształcie korony nakładana na górną część drążków\nzwoju Tory",
+        "Materiał i technika": "—",
+        "Numer inwentarzowy": "H/III/156",
+        "Wymiary": "Wymiary: wys. 44 cm, szer. podst. 16 cm",
+        "Czas powstania": "XX w",
+        "Opis przedmiotu": "Korona na Torę XX w. Ozdoba w kształcie korony nakładana na górną część drążków zwoju\nTory. Wymiary: wys. 44 cm, szer. podst. 16 cm.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_160",
@@ -7526,7 +8076,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_160.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/160",
+        "Przedmiot": "Meil (sukienka na Torę) z XX w. Kolor bordowy, ze złoconymi elementami\ndekoracyjnymi oraz frędzlami. Po renowacji",
+        "Materiał i technika": "złoconymi; aksamit",
+        "Numer inwentarzowy": "H/III/160",
+        "Wymiary": "—",
+        "Czas powstania": "XX w",
+        "Opis przedmiotu": "Meil (sukienka na Torę) z XX w. Kolor bordowy, ze złoconymi elementami dekoracyjnymi\noraz frędzlami. Po renowacji.\nWymiary meil ok: długość 76 cm (bez frędzli) - 80 cm\nszerokość: 41cm\ngóra sukienki:18 cm szerokości, 33 cm długości\nMateriał: aksamit, tył: - (coś jakby atłas)",
+        "Stan zachowania": "Po renowacji"
+      }
     },
     {
       "id": "H_III_161",
@@ -7653,7 +8213,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_161.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/161",
+        "Przedmiot": "Meil (sukienka na Torę) XX w",
+        "Materiał i technika": "aksamitu; haftowany; haftowane",
+        "Numer inwentarzowy": "H/III/161",
+        "Wymiary": "Wymiary: wys. 75 cm, szer. 42 cm",
+        "Czas powstania": "XX w",
+        "Opis przedmiotu": "Meil (sukienka na Torę) XX w. Wymiary: wys. 75 cm, szer. 42 cm. Z ciemnozielonego\naksamitu z naszytymi z innego materiału tablicami dekalogu (18 x 16 cm)\npodtrzymywanymi przez dwa gryfy oraz koroną (12 x 17 cm). Po bokach korony haftowany\nnapis ,,Keter Tora’’. Pod gryfami haftowane spirale. Poniżej tablic haftowane napisy od\ndołu obwiedzione stylizowaną wicią roślinną. Korona, spirale i wici zdobione dodatkowo\nczerwonymi i zielonymi guzkami. Wierzchnia pokrywa (33 x18 cm) i dół zdobione\ndoszytymi żółtymi frędzlami. Po renowacji.",
+        "Stan zachowania": "Po renowacji"
+      }
     },
     {
       "id": "H_III_163",
@@ -7780,7 +8350,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_163.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/163",
+        "Przedmiot": "Lampka chanukowa podróżna",
+        "Materiał i technika": "rytowanym; srebra",
+        "Numer inwentarzowy": "H/III/163",
+        "Wymiary": "Wymiary: dł. 8,2 cm, szer. 5 cm",
+        "Czas powstania": "1882",
+        "Opis przedmiotu": "Lampka chanukowa podróżna. Wymiary: dł. 8,2 cm, szer. 5 cm. Pochodzi z 1882 r. W\nformie prostokątnego pudełeczka z rytowanym na wieczku, spodzie i po bokach wzorem\ngeometrycznym (wężyki, kratownice, stylizowane kwiaty). Wewnątrz, w podłużnym, trzy\nsegmentowym pojemniczku, łączonym zawiaskami, znajduje się osiem sześciennych komór\n– pojemniczków z malutkim dzbanuszkiem, napisem w języku hebrajskim i rytowanym\nwzorem geometrycznym.\nSygnowana puncami na wierzchu:\n1) Prostokątna z literami rosyjskimi AG.\n2) Prostokątna z próbą srebra 84.\nNa spodzie:\n1) Prostokątna z literami rosyjskimi AG.\n2) Prostokątna z literami AK i datą 1882.\n3) Prostokątna z próbą srebra 84.\n4) W kształcie tarczy herbowej z jeźdźcem",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_164",
@@ -7907,7 +8487,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_164.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/164",
+        "Przedmiot": "Lampka chanukowa podróżna",
+        "Materiał i technika": "rytowanym; rytowanych; srebra",
+        "Numer inwentarzowy": "H/III/164",
+        "Wymiary": "Wymiary: dł. 8 cm, szer. 8 cm",
+        "Czas powstania": "1847",
+        "Opis przedmiotu": "Lampka chanukowa podróżna. Wymiary: dł. 8 cm, szer. 8 cm. Pochodzi z 1847 r. Podstawa\nw kształcie ośmioboku z rytowanym wzorem geometryczno – roślinnym. Wewnątrz napis\nhebrajski. Osiem trójkątnych komór – palniczków rytowanych wzorami geometrycznymi\n(wężyki, trójkąty) rozkładanych na zewnątrz, połączonych z podstawą zawiaskami. Z małym\ndzbanuszkiem. Uchwyt środkowy przytrzymujący odkręcony, w kształcie kolumny\nzwieńczonej Gwiazdą Dawida. Sygnowana na podstawie puncą z próbą srebra 12, datą\n1847, rozłożonym wokół owalu ze stylizowaną bramą miejską z półksiężycem nad nią.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_169",
@@ -8034,7 +8624,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_169.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/169",
+        "Przedmiot": "Lampka chanukowa podróżna",
+        "Materiał i technika": "rytowanymi; rytowany",
+        "Numer inwentarzowy": "H/III/169",
+        "Wymiary": "Wymiary: dł. 4 cm, szer. 12,3 x 8,2 cm",
+        "Czas powstania": "1842",
+        "Opis przedmiotu": "Lampka chanukowa podróżna. Wymiary: dł. 4 cm, szer. 12,3 x 8,2 cm. Pochodzi z 1842 r.\nOwalna, zamykana haczykiem. Wsparta na czterech trójpalczastych łapach. Wewnątrz w\ntrzech segmentach łączonych zawiasami 8 komór-palników. Pojemniczki zdobione\nrytowanymi motywami geometrycznymi stylizowanymi na wstążkę. Na ściance dzielącej\nkomory rytowany napis hebrajski. Wieczko zdobione rytowanymi stylizowanymi tablicami\ndekalogu zwieńczonymi koroną, umieszczonymi między kolumnami. Od góry łukowaty pas\nz pięcioramiennymi gwiazdami. Płytka ze zdobieniami przymocowana do płytki z masy\nplastycznej. Punce 2,3,4 powtórzone na spodzie wieczka. Lampka uzupełniona dwoma\nluźnymi dzbanuszkami (jeden z dziobkiem). Sygnowanymi puncą z próbą 84. Na spodzie\npunce:\n1) Prostokątna z rosyjskim napisem ,,Poluta”.\n2) Prostokątna z rosyjskimi literami MP i datą 1842.\n3) Prostokątna z próbą 84.\n4) Prostokątna, dwupolowa. Na górnym jeździec. Na dolnym wół.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_193",
@@ -8161,7 +8761,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_193.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/193",
+        "Przedmiot": "Balsaminka",
+        "Materiał i technika": "Srebro; Ażurowa",
+        "Numer inwentarzowy": "H/III/193",
+        "Wymiary": "Wymiary: wys. 15 cm",
+        "Czas powstania": "XIX w",
+        "Opis przedmiotu": "Balsaminka. Wymiary: wys. 15 cm. Srebro, pr. 84, z XIX w. Ażurowa sygnowana czterema\npuncami.",
+        "Stan zachowania": "—"
+      }
     },
     {
       "id": "H_III_219",
@@ -8288,7 +8898,17 @@
           "caption": "Kontrola czystości podstawy / nóżek na poziomie Z = 0 mm bez pozostałości stołu."
         }
       ],
-      "inventoryCardUrl": "karta-H_III_219.pdf"
+      "inventory": {
+        "Właściciel": "Muzeum – Zespół Synagogalny we Włodawie",
+        "Sygnatura karty": "H/III/219",
+        "Przedmiot": "Drejdel srebrny. Powstały w Rosji, XIX wiek. Wysokość 4,5 cm, szerokość 1,6 cm",
+        "Materiał i technika": "srebrny",
+        "Numer inwentarzowy": "H/III/219",
+        "Wymiary": "—",
+        "Czas powstania": "XIX wiek",
+        "Opis przedmiotu": "Drejdel srebrny. Powstały w Rosji, XIX wiek. Wysokość 4,5 cm, szerokość 1,6 cm.",
+        "Stan zachowania": "—"
+      }
     }
   ]
 }

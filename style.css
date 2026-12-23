@@ -1651,3 +1651,15 @@ button, select { min-height: 24px; }
   .museum-link { white-space: normal; }
   .inventory-card { padding-inline: .75rem; }
 }
+
+.project-link { display: inline-block; padding-block: .35rem; color: var(--accent); text-underline-offset: .15em; }
+.brand h1 { font-size: clamp(1.05rem,2vw,1.46rem); line-height: 1.22; white-space: normal; overflow-wrap: anywhere; }
+.inventory-fields dd { white-space: pre-line; }
+.inventory-description h4 { border-top: 1px solid var(--border-strong); padding-top: .9rem; margin-bottom: .45rem; }
+.inventory-description p, .inventory-description ol { margin: 0 0 .75rem; }
+.inventory-description li + li { margin-top: .45rem; }
+.project-info { max-width: 75ch; padding: 1.5rem; margin: auto; line-height: 1.6; }
+.project-info h1 { margin-block: 1rem; line-height: 1.2; }
+.project-info a { color: var(--accent); }
+.public-marks { background: white; display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; padding: 1.25rem; }
+.public-marks img { display: block; max-width: 100%; width: 260px; height: auto; }

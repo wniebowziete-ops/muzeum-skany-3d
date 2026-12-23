@@ -819,7 +819,7 @@ function bindUnits(text) {
 
 // --- Sidebar & Stage Header Population ---
 function populateSidebar(obj, idx, total) {
-  const titleBase = catalogData?.collectionTitle || 'Cyfrowe Archiwum Muzealne 3D';
+  const titleBase = catalogData?.collectionTitle || 'i-Muzeum Włodawa. Digitalizacja i udostępnienie zbiorów Muzeum – Zespołu Synagogalnego we Włodawie.';
   document.title = `${obj.id} — ${obj.title} | ${titleBase}`;
 
   if (catalogCounter && total > 0) {
@@ -839,13 +839,42 @@ function populateSidebar(obj, idx, total) {
   document.getElementById('objMaterial').textContent = obj.material || 'Brak danych';
   document.getElementById('kpiDims').textContent = bindUnits(obj.dimensionsMm?.label || 'Brak danych');
 
-  const inventoryDocument = document.getElementById('inventoryDocument');
-  const inventoryLink = document.getElementById('inventoryLink');
-  inventoryDocument.hidden = !obj.inventoryCardUrl;
-  if (obj.inventoryCardUrl) {
-    inventoryLink.href = obj.inventoryCardUrl;
-  } else {
-    inventoryLink.removeAttribute('href');
+  const metadata = document.getElementById('inventoryMetadata');
+  const description = document.getElementById('inventoryDescription');
+  const descriptionText = document.getElementById('inventoryDescriptionText');
+  const { 'Opis przedmiotu': detail, ...fields } = obj.inventory || {};
+  const labels = { 'Wymiary': 'Wymiary z karty', 'Numer inwentarzowy': 'Numer wpisany w karcie' };
+
+  metadata.replaceChildren();
+  for (const [label, value] of Object.entries(fields)) {
+    const row = document.createElement('div');
+    const term = document.createElement('dt');
+    const definition = document.createElement('dd');
+    term.textContent = labels[label] || label;
+    definition.textContent = value;
+    row.append(term, definition);
+    metadata.append(row);
+  }
+
+  description.hidden = !detail;
+  descriptionText.replaceChildren();
+  if (detail) {
+    const segments = detail.split(/\n(?=\s*\d+\.\s)/);
+    const intro = segments.shift().replace(/\n/g, ' ').trim();
+    if (intro) {
+      const paragraph = document.createElement('p');
+      paragraph.textContent = intro;
+      descriptionText.append(paragraph);
+    }
+    if (segments.length) {
+      const list = document.createElement('ol');
+      for (const entry of segments) {
+        const item = document.createElement('li');
+        item.textContent = entry.replace(/^\s*\d+\.\s*/, '').replace(/\n/g, ' ').trim();
+        list.append(item);
+      }
+      descriptionText.append(list);
+    }
   }
 }
 
